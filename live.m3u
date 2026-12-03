@@ -157,9 +157,6 @@ https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
 https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8
 #EXTINF:-1 group-title="Ελλάδα" tvg-id="EpsilonTV.gr@SD",Epsilon TV (1080p)
 https://neon.streams.gr:8081/epsilontv/index.m3u8
-#EXTINF:-1 group-title="Ελλάδα" tvg-id="ART.gr@SD",ART (480p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0
-https://rumble.com/live-hls-dvr/blZcqyKxIWU/playlist.m3u8
 #EXTINF:-1 group-title="Ελλάδα" tvg-id="ERTCosmos.gr@SD",ERT Cosmos (1080p)
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.mpd
 #EXTINF:-1 group-title="Ελλάδα" tvg-id="EuroTV.gr@SD",Euro TV (480p)
@@ -457,8 +454,6 @@ http://stream.mcquack.net/213/index.m3u8
 http://tshift-1.telecoma.tv/enisei/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="EuropaPlusTV.ru@SD",Europa Plus TV (576p)
 https://fs.uplink.kz/europa_plus/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Ρωσία" tvg-id="EuropaPlusTV.ru@Belarus",Europa Plus TV Belarus (576p)
-http://46.53.200.153:7777/play/EuropaPlus/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="EuropaPlusTV.ru@SD",Europa Plus TV SD (576p)
 http://stream.mcquack.net/184/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="Evrokino.ru@SD",Evrokino (576p)
@@ -672,8 +667,6 @@ https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Ρωσία" tvg-id="LawTV.ru@SD",Law TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/406/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="LiveMusicChannel.ru@HD",Live Music Channel HD (1080p)
-http://46.53.200.153:7777/play/Live_music_channel/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="Maidan.ru@SD",Maidan (720p)
 https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="Mama.ru@SD",Mama (576p)
@@ -824,8 +817,6 @@ http://stream.mcquack.net/153/index.m3u8
 http://stream.mcquack.net/419/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="Nano.ru@HD",Nano HD (1080p)
 http://185.23.80.23:8080/NANO_HD/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="NashKinopokaz.ru@HD",Nash Kinopokaz HD (576p)
-http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="NashaTema.ru@SD",Nasha Tema (1080p)
 https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="Nashe.ru@HD",Nashe HD (576p)
@@ -1034,8 +1025,6 @@ https://wisewatchoott.wiseplayout.com/RT/master.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0bw
 #EXTINF:-1 group-title="Ρωσία" tvg-id="RTGTV.ru@HD",RTG TV HD (1080p)
-http://46.53.200.153:7777/play/a00u/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="RTGTV.ru@HD",RTG TV HD (1080p)
 http://s7.merlive.am/rtgtv/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="RTGTV.ru@HD",RTG TV HD (1080p)
 http://stream.mcquack.net/164/index.m3u8
@@ -1128,8 +1117,6 @@ https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="RussiaK.ru@HD",Russia-K HD (1080p)
 https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="RussianExtremeUltra.ru@SD",Russian Extreme Ultra (1440p)
-http://46.53.200.153:7777/play/test_krask1/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="RussianMusicBox.ru@SD",Russian MusicBox (576p)
 http://stream.mcquack.net/319/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="RusskiyBestseller.ru@SD",Russkiy Bestseller (576p)
@@ -1151,15 +1138,11 @@ https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="SanktPeterburg.ru@HD",Sankt-Peterburg HD (720p)
 https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="Saphire.ru@SD",Saphire (1080p)
-http://46.53.200.153:7777/play/Sapfir_HD/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="Saphire.ru@SD",Saphire (1080p)
 http://77.232.131.211/Sapfir/manifest.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="Sarafan.ru@SD",Sarafan (576p)
 http://s7.merlive.am/Sarafan/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="Sarafan.ru@SD",Sarafan (576p)
 http://stream.mcquack.net/81/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="ShansonTV.ru@SD",Shanson TV (576p)
-http://46.53.200.153:7777/play/Shanson_TV/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="ShansonTV.ru@SD",Shanson TV (576p)
 http://catchup.videoline.ru/shanson/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="ShansonTV.ru@SD",Shanson TV (576p)
@@ -1387,8 +1370,6 @@ http://s7.merlive.am/21TV/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="TV21.ru@SD",TV 21 (576p)
 https://fs.uplink.kz/tvxxi/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Ρωσία" tvg-id="TV21International.ru@SD",TV 21 International (576p)
-http://46.53.200.153:7777/play/TV-21M/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="TV21International.ru@SD",TV 21 International (576p)
 http://stream.mcquack.net/152/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="TV1000RussianKinoGlobal.ru@SD",TV1000 Russian Kino Global
 http://213.91.179.28:8000/play/a0bx
@@ -1473,13 +1454,9 @@ https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="VestiFM.ru@HD",Vesti FM (720p)
 https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuExplore.ru@SD",viju Explore (576p)
-http://46.53.200.153:7777/play/a01i/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="vijuExplore.ru@SD",viju Explore (576p)
 http://stream.mcquack.net/239/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuExplore.ru@SD",viju Explore (576p)
 https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Ρωσία" tvg-id="vijuHistory.ru@SD",viju History (576p)
-http://46.53.200.153:7777/play/a01j/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuHistory.ru@SD",viju History (576p)
 http://178.124.179.122:8080/HistoryHD/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuHistory.ru@SD",viju History (576p)
@@ -1489,11 +1466,7 @@ https://fs.uplink.kz/viju_history/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuNature.ru@SD",viju Nature (1080p)
 https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuNature.ru@SD",viju Nature (576p)
-http://46.53.200.153:7777/play/a01k/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="vijuNature.ru@SD",viju Nature (576p)
 https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Ρωσία" tvg-id="vijuTV1000.ru@SD",viju TV1000 (576p)
-http://46.53.200.153:7777/play/TV_1000/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuTV1000.ru@SD",viju TV1000 (576p)
 http://stream.mcquack.net/110/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuTV1000.ru@SD",viju TV1000 (576p)
@@ -1501,39 +1474,23 @@ https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuTV1000action.ru@SD",viju TV1000 action (1080p)
 https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuTV1000action.ru@SD",viju TV1000 action (576p)
-http://46.53.200.153:7777/play/a01h/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="vijuTV1000action.ru@SD",viju TV1000 action (576p)
 http://stream.mcquack.net/100/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuTV1000action.ru@SD",viju TV1000 action (576p)
 https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Ρωσία" tvg-id="vijuTV1000novella.ru@HD",viju TV1000 novella HD (1080p)
-http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="vijuTV1000romantica.ru@HD",viju TV1000 romantica HD (1080p)
-http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuTV1000russkoe.ru@SD",viju TV1000 russkoe (1080p)
 https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuTV1000russkoe.ru@SD",viju TV1000 russkoe (1080p)
 https://stream8.cinerama.uz/1059/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuTV1000russkoe.ru@SD",viju TV1000 russkoe (576p)
-http://46.53.200.153:7777/play/a01g/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="vijuTV1000russkoe.ru@SD",viju TV1000 russkoe (576p)
 https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuPlusComedy.ru@HD",viju+ Comedy HD (1080p)
-http://46.53.200.153:7777/play/Viju_Comedy_HD/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="vijuPlusComedy.ru@HD",viju+ Comedy HD (1080p)
 http://stream.mcquack.net/201/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="vijuPlusMegahit.ru@HD",viju+ Megahit HD (1080p)
-http://46.53.200.153:7777/play/Viju_Megahit_HD/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuPlusMegahit.ru@HD",viju+ Megahit HD (1080p)
 http://stream.mcquack.net/200/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuPlusPlanet.ru@HD",viju+ Planet HD (1080p)
 http://stream.mcquack.net/240/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuPlusPremiere.ru@HD",viju+ Premiere HD (1080p)
-http://46.53.200.153:7777/play/Viju_Premiere/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="vijuPlusPremiere.ru@HD",viju+ Premiere HD (1080p)
 http://stream.mcquack.net/202/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="vijuPlusSerial.ru@HD",viju+ Serial HD (1080p)
-http://46.53.200.153:7777/play/Viju_Serial_HD/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuPlusSerial.ru@HD",viju+ Serial HD (1080p)
 http://stream.mcquack.net/311/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuPlusSport.ru@SD",viju+ Sport (1080p)
@@ -1541,13 +1498,9 @@ https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuPlusSport.ru@SD",viju+ Sport (576p)
 http://31.148.5.241/Viasat_Sport/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuPlusSport.ru@SD",viju+ Sport (576p)
-http://46.53.200.153:7777/play/Viasat_Sport/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="vijuPlusSport.ru@SD",viju+ Sport (576p)
 http://stream.mcquack.net/333/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="vijuPlusSport.ru@SD",viju+ Sport (576p)
 https://fs.uplink.kz/viju_sport/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Ρωσία" tvg-id="vijuPlusSport.ru@HD",viju+ Sport HD (1080p)
-http://46.53.200.153:7777/play/a01l/index.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="VitrinaTV.ru@SD",Vitrina TV (720p)
 https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="VIVARussia.ru@SD",VIVA Russia (1080p)
