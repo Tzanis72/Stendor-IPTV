@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:43:42Z",
+ "updated": "2026-12-06T12:44:45Z",
  "channels": [
   {
    "id": "ert",
@@ -7,15 +7,15 @@
    "file": "ert.json",
    "lang": "gr",
    "shows": 656,
-   "updated": "2026-12-05T12:39:46Z"
+   "updated": "2026-12-06T12:40:30Z"
   },
   {
    "id": "skai",
    "name": "ΣΚΑΪ",
    "file": "skai.json",
    "lang": "gr",
-   "shows": 63,
-   "updated": "2026-12-05T12:40:06Z"
+   "shows": 65,
+   "updated": "2026-12-06T12:40:54Z"
   },
   {
    "id": "mega",
@@ -23,7 +23,7 @@
    "file": "mega.json",
    "lang": "gr",
    "shows": 143,
-   "updated": "2026-12-05T12:40:36Z"
+   "updated": "2026-12-06T12:41:32Z"
   },
   {
    "id": "ant1",
@@ -39,7 +39,7 @@
    "file": "ru_youtube.json",
    "lang": "ru",
    "shows": 233,
-   "updated": "2026-12-05T12:43:42Z"
+   "updated": "2026-12-06T12:44:44Z"
   }
  ]
 }
