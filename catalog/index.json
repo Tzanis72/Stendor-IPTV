@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:04:27Z",
+ "updated": "2026-12-13T18:35:54Z",
  "channels": [
   {
    "id": "ert",
@@ -7,7 +7,7 @@
    "file": "ert.json",
    "lang": "gr",
    "shows": 656,
-   "updated": "2026-12-12T18:59:24Z"
+   "updated": "2026-12-13T18:31:22Z"
   },
   {
    "id": "skai",
@@ -15,7 +15,7 @@
    "file": "skai.json",
    "lang": "gr",
    "shows": 67,
-   "updated": "2026-12-12T18:59:53Z"
+   "updated": "2026-12-13T18:31:51Z"
   },
   {
    "id": "mega",
@@ -23,15 +23,15 @@
    "file": "mega.json",
    "lang": "gr",
    "shows": 143,
-   "updated": "2026-12-12T19:01:19Z"
+   "updated": "2026-12-13T18:32:44Z"
   },
   {
    "id": "ant1",
    "name": "ANT1",
    "file": "ant1.json",
    "lang": "gr",
-   "shows": 13,
-   "updated": "2026-12-12T19:01:39Z"
+   "shows": 12,
+   "updated": "2026-12-13T18:33:11Z"
   },
   {
    "id": "ru_youtube",
@@ -39,7 +39,7 @@
    "file": "ru_youtube.json",
    "lang": "ru",
    "shows": 233,
-   "updated": "2026-12-12T19:04:27Z"
+   "updated": "2026-12-13T18:35:54Z"
   }
  ]
 }
