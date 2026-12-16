@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-15T23:56:00Z",
+ "updated": "2026-12-16T14:58:19Z",
  "channels": [
   {
    "id": "ert",
    "name": "Αρχείο ΕΡΤ",
    "file": "ert.json",
    "lang": "gr",
-   "shows": 656,
-   "updated": "2026-12-15T23:52:06Z"
+   "shows": 657,
+   "updated": "2026-12-16T14:54:52Z"
   },
   {
    "id": "skai",
@@ -15,7 +15,7 @@
    "file": "skai.json",
    "lang": "gr",
    "shows": 67,
-   "updated": "2026-12-15T23:52:25Z"
+   "updated": "2026-12-16T14:55:11Z"
   },
   {
    "id": "mega",
@@ -23,15 +23,15 @@
    "file": "mega.json",
    "lang": "gr",
    "shows": 143,
-   "updated": "2026-12-15T23:52:54Z"
+   "updated": "2026-12-16T14:55:40Z"
   },
   {
    "id": "ant1",
    "name": "ANT1",
    "file": "ant1.json",
    "lang": "gr",
-   "shows": 12,
-   "updated": "2026-12-15T23:53:18Z"
+   "shows": 11,
+   "updated": "2026-12-16T14:55:46Z"
   },
   {
    "id": "ru_youtube",
@@ -39,7 +39,7 @@
    "file": "ru_youtube.json",
    "lang": "ru",
    "shows": 233,
-   "updated": "2026-12-15T23:56:00Z"
+   "updated": "2026-12-16T14:58:19Z"
   }
  ]
 }
