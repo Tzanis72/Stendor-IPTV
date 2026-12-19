@@ -169,6 +169,8 @@ https://stream.deep1.ru/deep1mp3
 https://radiorecord.hostingradio.ru/techno96.aacp
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.ZpDxYw69IWSE3CCrAHa7XQHaHa%3Fr%3D0%26pid%3DApi&f=1&ipt=ac5f6255864f664ac8eb51407a05bd567ddf9f15ab834acef49c6f92ef69a756&ipo=images" group-title="Ραδιόφωνο",101.ru Музыка и песни из советских фильмов
 https://pub0102.101.ru:8443/stream/personal/aacp/64/661332?
+#EXTINF:-1 tvg-logo="https://c22.radioboss.fm/w/artwork/144.jpg" group-title="Ραδιόφωνο",Radio Gameplay
+https://c22.radioboss.fm:8144/GamePlay
 #EXTINF:-1 tvg-logo="https://radio-onliner.ru/assets/images/radio/radio-vysockij.png" group-title="Ραδιόφωνο",Высоцкий
 https://rr-vysockij.hostingradio.ru/vysockij96.aacp
 #EXTINF:-1 tvg-logo="https://api.radioplayer.ru/images/energy_colored.svg" group-title="Ραδιόφωνο",NRJ Russia
@@ -205,6 +207,8 @@ http://79.120.39.202:8000/dubtechno
 https://oldhit.org:8000/
 #EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",нафталин fm
 https://radiorecord.hostingradio.ru/naft96.aacp
+#EXTINF:-1 tvg-logo="https://101.ru/proxy/vardata/modules/channel/image/8700bf0eb42cee25219de44034753570.jpg" group-title="Ραδιόφωνο",101.ru Enigma
+https://srv01.gpmradio.ru/stream/pro/aac/64/175
 #EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/logo_rfm_90.png" group-title="Ραδιόφωνο",Ретро FM 90e
 http://retro90.hostingradio.ru:8025/retro90-128.mp3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/t1KqoqK.png" group-title="Ραδιόφωνο",Classical Baroque - Caprice
@@ -243,6 +247,8 @@ https://nashe1.hostingradio.ru/ultra-256
 https://tntradio.hostingradio.ru:8027/hhr128.mp3
 #EXTINF:-1 tvg-logo="https://radiocenter.pro/files/stations/1478/italo-disco-101-md.webp" group-title="Ραδιόφωνο",101.ru Italo Disco
 https://srv01.gpmradio.ru/stream/pro/aac/64/161
+#EXTINF:-1 tvg-logo="https://cdnn11.img.sputnik.by/i/favicon/favicon-120x120.png" group-title="Ραδιόφωνο",Sputnik News Belarussian
+https://nfw.ria.ru/flv/audio.aspx?ID=68862011&amp;type=mp3
 #EXTINF:-1 tvg-logo="https://relax-fm.ru/design/images/img_for_design/icons/touch-icon-ipad.png" group-title="Ραδιόφωνο",=- Relax-FM -=
 http://ic4.101.ru:8000/stream/air/aac/64/200
 #EXTINF:-1 tvg-logo="https://www.radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Record - Christmas
@@ -251,6 +257,8 @@ https://radiorecord.hostingradio.ru/christmas96.aacp
 http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps
 #EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/radio-sovetskaya-estrada.png" group-title="Ραδιόφωνο",Советская эстрада
 https://evcast.mediacp.eu:2070/stream
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Авторадио 107.7 FM
+https://online2.gkvr.ru:8001/avtoradio_mzd_64.aac
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",НОВОЕ РАДИО
 http://stream.newradio.ru/moscow.novoe.aacp
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Radio Caprice - Drum 'n' Bass [2]
@@ -391,11 +399,3 @@ https://pub0101.101.ru/stream/pro/aac/64/158
 https://pub0102.101.ru:8443/stream/pro/aac/64/448
 #EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA IV] The Journey [GTARadio.net]
 https://audio.gtaradio.net/4/classical_ambient
-#EXTINF:-1 tvg-logo="http://radcap.ru/stylegraf/forestpsytrance-c.jpg" group-title="Ραδιόφωνο",Radio Caprice - Forest Psytrance
-http://213.141.131.10:8000/forestpsytrance
-#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Радио Monte Carlo 102.1FM
-https://montecarlo.hostingradio.ru/montecarlo128.mp3
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио ЗВЕЗДА - Центральная Россия
-https://zvezda-radio128.mediacdn.ru/radio/zvezda/zvezda_128
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио Монте Карло - Wonderful Blues
-https://mc-blues.hostingradio.ru/blues96.aacp
