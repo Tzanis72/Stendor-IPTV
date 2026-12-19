@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:44:58Z",
+ "updated": "2026-12-19T11:45:07Z",
  "channels": [
   {
    "id": "ert",
@@ -35,11 +35,59 @@
   },
   {
    "id": "ru_youtube",
-   "name": "Ρωσικές σειρές",
+   "name": "YouTube: Mosfilm & studios",
    "file": "ru_youtube.json",
    "lang": "ru",
    "shows": 233,
    "updated": "2026-12-19T09:44:58Z"
+  },
+  {
+   "id": "ru_films",
+   "name": "Films: Mosfilm & Lenfilm",
+   "file": "ru_films.json",
+   "lang": "ru",
+   "shows": 15,
+   "updated": "2026-12-19T11:39:26Z"
+  },
+  {
+   "id": "ru_series",
+   "name": "Series: Star Media",
+   "file": "ru_series.json",
+   "lang": "ru",
+   "shows": 149,
+   "updated": "2026-12-19T11:39:44Z"
+  },
+  {
+   "id": "ru_kultura",
+   "name": "Kultura",
+   "file": "ru_kultura.json",
+   "lang": "ru",
+   "shows": 3,
+   "updated": "2026-12-19T11:39:49Z"
+  },
+  {
+   "id": "ru_kids",
+   "name": "Kids: Soyuzmultfilm, Yeralash, Karusel",
+   "file": "ru_kids.json",
+   "lang": "ru",
+   "shows": 29,
+   "updated": "2026-12-19T11:42:46Z"
+  },
+  {
+   "id": "ru_tv",
+   "name": "TV shows: Channel One, Russia 1, NTV",
+   "file": "ru_tv.json",
+   "lang": "ru",
+   "shows": 172,
+   "updated": "2026-12-19T11:43:45Z"
+  },
+  {
+   "id": "ru_moscow24",
+   "name": "Moscow 24",
+   "file": "ru_moscow24.json",
+   "lang": "ru",
+   "shows": 103,
+   "updated": "2026-12-19T11:41:14Z"
   }
  ]
 }

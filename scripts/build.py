@@ -536,11 +536,11 @@ def check_stream(url, depth=0):
     return None
 
 
-def build_radio():
+def build_radio(cc="GR", out_file=RADIO_FILE):
     data = None
     for base in RADIO_API:
         try:
-            data = json.loads(get(f"{base}/json/stations/bycountrycodeexact/GR?hidebroken=true"
+            data = json.loads(get(f"{base}/json/stations/bycountrycodeexact/{cc}?hidebroken=true"
                                   f"&order=clickcount&reverse=true&limit=500", "application/json")[0])
             break
         except Exception as e:  # noqa: BLE001
@@ -554,7 +554,7 @@ def build_radio():
         # Το κόμμα χαλάει το όνομα στο M3U: «95,1» -> «95.1», αλλιώς «, » -> « - »
         name = re.sub(r"(\d),(\d)", r"\1.\2", name).replace(",", " -").strip(" -")
         url = (st.get("url_resolved") or st.get("url") or "").strip()
-        key = re.sub(r"[^a-z0-9α-ω]", "", name.lower())
+        key = re.sub(r"[^a-z0-9α-ωа-яё]", "", name.lower())
         if not name or not url or key in seen:
             continue
         seen.add(key)
@@ -590,9 +590,9 @@ def build_radio():
         print(f"  ! ραδιόφωνο: μόνο {kept} σταθμοί - κρατάω την παλιά λίστα")
         return
     os.makedirs(CATALOG, exist_ok=True)
-    with open(RADIO_FILE, "w", encoding="utf-8") as f:
+    with open(out_file, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
-    print(f"  ✓ radio.m3u: {kept} σταθμοί", flush=True)
+    print(f"  ✓ {os.path.basename(out_file)}: {kept} σταθμοί", flush=True)
 
 
 # ============================== ΡΩΣΙΚΕΣ ΣΕΙΡΕΣ (YouTube) ==============================
@@ -670,29 +670,102 @@ def build_youtube_ru():
                 n += 1
             print(f"  ✓ {name}: {n} σειρές")
     shows.sort(key=lambda s: s["t"].lower())
-    return {"id": "ru_youtube", "name": "Ρωσικές σειρές", "lang": "ru", "updated": now(),
+    return {"id": "ru_youtube", "name": "YouTube: Mosfilm & studios", "lang": "ru", "updated": now(),
+            "genres": sorted({s["g"] for s in shows}), "shows": shows}
+
+
+# ============================== ΡΩΣΙΚΑ ΚΑΝΑΛΙΑ (Rutube) ==============================
+# Επίσημα κανάλια ρωσικών σταθμών και στούντιο στο Rutube (το ρωσικό «YouTube»), που ανεβάζουν
+# δωρεάν ολόκληρα επεισόδια, ταινίες και ντοκιμαντέρ. Κάθε playlist του καναλιού = μία εκπομπή.
+# Το επεισόδιο αποθηκεύεται ως rutube:<κωδικός> και η εφαρμογή βρίσκει τη ροή όταν το πατάς.
+# Μόνο για την εφαρμογή Stendor IPTV RU (γλώσσα "ru"). Ονόματα/είδη στα αγγλικά (μενού στα αγγλικά).
+
+RUTUBE = "https://rutube.ru/api"
+RUTUBE_MAX_PLAYLISTS = 150   # ανά κανάλι
+RUTUBE_MAX_EPISODES = 100    # ανά εκπομπή (τα πιο πρόσφατα)
+RUTUBE_SKIP = re.compile(r"анонс|трейлер|тизер|shorts|шортс|фрагмент|прямой эфир", re.I)
+
+# (id αρχείου, όνομα στην εφαρμογή, είδος, [(κωδικός χρήστη Rutube, όνομα καναλιού)])
+RUTUBE_GROUPS = [
+    ("ru_films", "Films: Mosfilm & Lenfilm", "Films", [(25963146, "Mosfilm"), (1792500, "Lenfilm")]),
+    ("ru_series", "Series: Star Media", "Series", [(141565, "Star Media")]),
+    ("ru_kultura", "Kultura", "Culture & documentaries", [(24620649, "Kultura")]),
+    ("ru_kids", "Kids: Soyuzmultfilm, Yeralash, Karusel", "Kids",
+     [(83666448, "Soyuzmultfilm"), (12056, "Soyuzmultfilm"), (12070, "Yeralash"), (26106394, "Karusel")]),
+    ("ru_tv", "TV shows: Channel One, Russia 1, NTV", "TV shows",
+     [(23460655, "Channel One"), (24620967, "Russia 1"), (23178409, "NTV"), (23367587, "TV Centre"), (12050, "Zvezda")]),
+    ("ru_moscow24", "Moscow 24", "City & reports", [(24309939, "Moscow 24")]),
+]
+
+
+def rget(path):
+    return json.loads(get(RUTUBE + path, "application/json")[0])
+
+
+def rutube_pages(path, limit):
+    out, page = [], 1
+    while len(out) < limit and page <= 30:
+        d = rget(f"{path}{'&' if '?' in path else '?'}page={page}")
+        out += d.get("results") or []
+        if not d.get("has_next"):
+            break
+        page += 1
+    return out[:limit]
+
+
+def rutube_show(arg):
+    pl, label = arg
+    vids = rutube_pages(f"/playlist/custom/{pl['id']}/videos/", RUTUBE_MAX_EPISODES)
+    eps = [{"l": clean(v.get("title") or "?"), "u": f"rutube:{v['id']}"}
+           for v in vids if v.get("id") and not v.get("is_adult") and not RUTUBE_SKIP.search(v.get("title") or "")]
+    if len(eps) < 2:
+        return None
+    return {"t": clean(pl.get("title") or "?"), "g": label, "d": "", "e": eps}
+
+
+def build_rutube(group):
+    _, name, genre, users = group
+    jobs, extra = [], []
+    for uid, label in users:
+        try:
+            pls = [p for p in rutube_pages(f"/playlist/user/{uid}/", RUTUBE_MAX_PLAYLISTS)
+                   if p.get("videos_count", 0) >= 2 and not p.get("is_hidden") and not RUTUBE_SKIP.search(p.get("title") or "")]
+            print(f"  {label}: {len(pls)} playlists")
+            jobs += [(p, label) for p in pls]
+            if not pls:   # κανάλι χωρίς playlists: τα πιο πρόσφατα βίντεό του ως μία εκπομπή
+                vids = rutube_pages(f"/video/person/{uid}/", RUTUBE_MAX_EPISODES)
+                eps = [{"l": clean(v.get("title") or "?"), "u": f"rutube:{v['id']}"} for v in vids
+                       if v.get("id") and not v.get("is_adult") and not RUTUBE_SKIP.search(v.get("title") or "")]
+                if len(eps) >= 2:
+                    extra.append({"t": f"{label}: latest", "g": label, "d": "", "e": eps})
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! {label}: {e}")
+    shows = [x for x in pmap(rutube_show, jobs, workers=6) if x] + extra
+    shows.sort(key=lambda s: s["t"].lower())
+    return {"id": group[0], "name": name, "lang": "ru", "updated": now(),
             "genres": sorted({s["g"] for s in shows}), "shows": shows}
 
 
 # ============================== ΣΕΙΡΕΣ ==============================
 
 # Κάθε κανάλι: (id, όνομα, συνάρτηση, γλώσσα). Νέα κανάλια προστίθενται εδώ.
-# Γλώσσα "gr" = εμφανίζεται και στις δύο εφαρμογές, "ru" = μόνο στην IPTV GR-RU.
+# Γλώσσα "gr" = μόνο στο Stendor IPTV, "ru" = μόνο στο Stendor IPTV RU.
 CHANNELS = [
     ("ert", "Αρχείο ΕΡΤ", build_ert, "gr"),
     ("skai", "ΣΚΑΪ", build_skai, "gr"),
     ("mega", "Mega", build_mega, "gr"),
     ("ant1", "ANT1", build_ant1, "gr"),
-    ("ru_youtube", "Ρωσικές σειρές", build_youtube_ru, "ru"),
-]
+    ("ru_youtube", "YouTube: Mosfilm & studios", build_youtube_ru, "ru"),
+] + [(g[0], g[1], (lambda g=g: build_rutube(g)), "ru") for g in RUTUBE_GROUPS]
 
 
 def build_series():
     os.makedirs(CATALOG, exist_ok=True)
-    try:
-        build_radio()
-    except Exception as e:  # noqa: BLE001
-        print(f"  ! ραδιόφωνο: {e}")
+    for cc, out in (("GR", RADIO_FILE), ("RU", os.path.join(CATALOG, "radio_ru.m3u"))):
+        try:
+            build_radio(cc, out)
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! ραδιόφωνο {cc}: {e}")
     for cid, name, fn, _lang in CHANNELS:
         print(f"→ {name}")
         try:
