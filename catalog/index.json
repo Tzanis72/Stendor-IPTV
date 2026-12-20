@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:54:45Z",
+ "updated": "2026-12-20T09:57:28Z",
  "channels": [
   {
    "id": "ert",
@@ -7,7 +7,7 @@
    "file": "ert.json",
    "lang": "gr",
    "shows": 657,
-   "updated": "2026-12-19T11:47:48Z"
+   "updated": "2026-12-20T09:49:51Z"
   },
   {
    "id": "skai",
@@ -15,7 +15,7 @@
    "file": "skai.json",
    "lang": "gr",
    "shows": 67,
-   "updated": "2026-12-19T11:48:07Z"
+   "updated": "2026-12-20T09:50:14Z"
   },
   {
    "id": "mega",
@@ -23,7 +23,7 @@
    "file": "mega.json",
    "lang": "gr",
    "shows": 143,
-   "updated": "2026-12-19T11:48:36Z"
+   "updated": "2026-12-20T09:50:53Z"
   },
   {
    "id": "ant1",
@@ -31,7 +31,7 @@
    "file": "ant1.json",
    "lang": "gr",
    "shows": 13,
-   "updated": "2026-12-19T09:42:18Z"
+   "updated": "2026-12-20T09:51:06Z"
   },
   {
    "id": "ru_youtube",
@@ -39,7 +39,7 @@
    "file": "ru_youtube.json",
    "lang": "ru",
    "shows": 233,
-   "updated": "2026-12-19T11:51:23Z"
+   "updated": "2026-12-20T09:53:47Z"
   },
   {
    "id": "ru_films",
@@ -47,7 +47,7 @@
    "file": "ru_films.json",
    "lang": "ru",
    "shows": 15,
-   "updated": "2026-12-19T11:51:29Z"
+   "updated": "2026-12-20T09:53:54Z"
   },
   {
    "id": "ru_series",
@@ -55,7 +55,7 @@
    "file": "ru_series.json",
    "lang": "ru",
    "shows": 149,
-   "updated": "2026-12-19T11:51:47Z"
+   "updated": "2026-12-20T09:54:20Z"
   },
   {
    "id": "ru_kultura",
@@ -63,7 +63,7 @@
    "file": "ru_kultura.json",
    "lang": "ru",
    "shows": 3,
-   "updated": "2026-12-19T11:51:54Z"
+   "updated": "2026-12-20T09:54:25Z"
   },
   {
    "id": "ru_kids",
@@ -71,7 +71,7 @@
    "file": "ru_kids.json",
    "lang": "ru",
    "shows": 29,
-   "updated": "2026-12-19T11:52:15Z"
+   "updated": "2026-12-20T09:54:50Z"
   },
   {
    "id": "ru_tv",
@@ -79,7 +79,7 @@
    "file": "ru_tv.json",
    "lang": "ru",
    "shows": 172,
-   "updated": "2026-12-19T11:53:17Z"
+   "updated": "2026-12-20T09:56:11Z"
   },
   {
    "id": "ru_moscow24",
