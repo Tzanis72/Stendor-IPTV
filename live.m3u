@@ -141,7 +141,7 @@ https://live.streams.ovh/tvcreta/tvcreta/chunklist.m3u8
 https://verginanews.gr:8443/hls_live/stream1.m3u8
 #EXTINF:-1 group-title="Ελλάδα" tvg-id="Xplore.gr@SD",Xplore (714p) [Geo-blocked]
 http://web.onair-radio.eu:1935/explorecy/explorecy/playlist.m3u8
-#EXTINF:-1 group-title="Ελλάδα" tvg-id="ZouglaTV.gr@HD",Zougla TV (720p)
+#EXTINF:-1 group-title="Ελλάδα" tvg-id="ZouglaTV.gr@SD",Zougla TV (720p)
 https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8
 #EXTINF:-1 group-title="Ελλάδα" tvg-id="HellenicParliamentTV.gr@SD",Βουλή Τηλεόραση (360p) [Not 24/7]
 https://streamer-cache.grnet.gr/parliament/parltv.sdp/master.m3u8
@@ -725,7 +725,7 @@ https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
 http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="Skorayapomoshch.ru@SD",Skoraya pomoshch (1080p)
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="SmileTV.ru@SD",Smile TV (720p)
+#EXTINF:-1 group-title="Ρωσία" tvg-id="SmileTV.ru@HD",Smile TV (720p)
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="Smotrim100Detskoe.ru@SD",Smotrim 100% Detskoe (1080p)
 https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
@@ -1089,7 +1089,7 @@ https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
 https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="Simferopol24.ru@SD",Симферополь 24
 https://simf.1tvcrimea.ru/simferopol24.m3u8
-#EXTINF:-1 group-title="Ρωσία" tvg-id="SmileTV.ru@SD",Смайл ТВ
+#EXTINF:-1 group-title="Ρωσία" tvg-id="SmileTV.ru@HD",Смайл ТВ
 https://5f05e059699ae.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
 #EXTINF:-1 group-title="Ρωσία" tvg-id="Solnce.ru@SD",Солнце (576p)
 http://tv.mediacdn.ru/live/solntse/playlist.m3u8
