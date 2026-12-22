@@ -5,397 +5,397 @@ https://icecast.anon.fm/radio
 https://icecast-radiovanya.cdnvideo.ru/radiovanya
 #EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/8/248.v10.png" group-title="Ραδιόφωνο",Русское Радио
 https://rusradio.hostingradio.ru/rusradio96.aacp
-#EXTINF:-1 tvg-logo="https://radiomap.eu/2015/images/icon-120.png" group-title="Ραδιόφωνο",Европа плюс
-http://ep128server.streamr.ru:8030/ep128
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",DFM Дискач 90-х
 https://dfm-disc90.hostingradio.ru/disc9096.aacp
+#EXTINF:-1 tvg-logo="https://radiomap.eu/2015/images/icon-120.png" group-title="Ραδιόφωνο",Европа плюс
+http://ep128server.streamr.ru:8030/ep128
 #EXTINF:-1 tvg-logo="https://dfm.ru/uploads/favicon.ico" group-title="Ραδιόφωνο",DFM RUSSIAN DANCE
 https://dfm-dfmrusdance.hostingradio.ru/dfmrusdance96.aacp?0.9987259013359274
 #EXTINF:-1 tvg-logo="https://radiojazzfm.ru/favicons/apple-touch-icon.png" group-title="Ραδιόφωνο",Instrumental Jazz
 https://jfm1.hostingradio.ru:14536/ijstream.mp3
-#EXTINF:-1 tvg-logo="http://www.mixadance.fm/apple-touch-icon.png" group-title="Ραδιόφωνο",Mixadance FM
-https://stream.mixadance.fm/mixadance
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Шансон Радио
 http://chanson.hostingradio.ru:8041/chanson128.mp3
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио «Комсомольская Правда» | КП Россия
-http://kpradio.hostingradio.ru:8000/russia.radiokp128.mp3
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио Маяк (Radio Mayak)
 http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/76/%D0%9D%D0%90%D0%A8%D0%95_%D0%A0%D0%90%D0%94%D0%98%D0%9E.jpg" group-title="Ραδιόφωνο",Наше Радио
-http://nashe.streamr.ru/nashe-128.mp3
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Русский Рок - Russian Rock
-http://rock.volna.top/RusRock
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EQPXIuJ.png" group-title="Ραδιόφωνο",101.RU - Дискотека СССР
-https://pub0201.101.ru/stream/pro/aac/64/144
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио Русские Песни
-http://listen.rusongs.ru/ru-mp3-128
+#EXTINF:-1 tvg-logo="http://www.mixadance.fm/apple-touch-icon.png" group-title="Ραδιόφωνο",Mixadance FM
+https://stream.mixadance.fm/mixadance
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Вести FM (AAC)
 https://icecast-vgtrk.cdnvideo.ru/vestifm_aac_32kbps
 #EXTINF:-1 tvg-logo="https://dorognoe.ru/assets/default/i/fav_114x114.png" group-title="Ραδιόφωνο",дорожное радио (Dorognoe Radio)
 http://dorognoe.hostingradio.ru:8000/dorognoe
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Русский Рок - Russian Rock
+http://rock.volna.top/RusRock
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио «Комсомольская Правда» | КП Россия
+http://kpradio.hostingradio.ru:8000/russia.radiokp128.mp3
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EQPXIuJ.png" group-title="Ραδιόφωνο",101.RU - Дискотека СССР
+https://pub0201.101.ru/stream/pro/aac/64/144
 #EXTINF:-1 tvg-logo="https://radiokp.ru/modules/custom/dna_kpradio/modules/kp_favicon/img/favicon-194x194.png?v=1.1" group-title="Ραδιόφωνο",Комсомольская правда
 https://kpradio.hostingradio.ru:8000/64
-#EXTINF:-1 tvg-logo="https://lounge.luxury/img/apple-touch-icon.png?1" group-title="Ραδιόφωνο",Luxury Lounge - Late night - Deep sleep & Meditation
-http://188.40.109.122:8000/ices3
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио Русские Песни
+http://listen.rusongs.ru/ru-mp3-128
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Ретро ФМ
 http://retroserver.streamr.ru:8043/retro128
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Relax FM Chillout
 https://pub0201.101.ru/stream/trust/mp3/128/24?
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/76/%D0%9D%D0%90%D0%A8%D0%95_%D0%A0%D0%90%D0%94%D0%98%D0%9E.jpg" group-title="Ραδιόφωνο",Наше Радио
+http://nashe.streamr.ru/nashe-128.mp3
+#EXTINF:-1 tvg-logo="https://lounge.luxury/img/apple-touch-icon.png?1" group-title="Ραδιόφωνο",Luxury Lounge - Late night - Deep sleep & Meditation
+http://188.40.109.122:8000/ices3
 #EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/100/radio7-na7holmah.png" group-title="Ραδιόφωνο",Радио 7 на семи холмах - Настроение счастья
 https://radio7.hostingradio.ru:8040/radio7_happiness64.aacp
-#EXTINF:-1 tvg-logo="https://radiokniga.com/rk.ico" group-title="Ραδιόφωνο",Радио Книга
-http://bookradio.hostingradio.ru:8069/fm
-#EXTINF:-1 tvg-logo="https://www.nashe.ru/favicons/apple-touch-icon.png" group-title="Ραδιόφωνο",Nashe Radio
-http://nashe1.hostingradio.ru/nashe-128.mp3
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Маруся ФМ
-https://listen.vdfm.ru:8000/marusya
-#EXTINF:-1 tvg-logo="https://discomagic.ru/apple-touch-icon.png" group-title="Ραδιόφωνο",Disco Magic - Новогоднее
-https://radio.discomagic.ru/mood-novogodnee
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",РЕТРО ХИТ - RETRO HIT
-http://retro.volna.top/Retro
 #EXTINF:-1 tvg-logo="https://volna.top/logoradio/deep.svg" group-title="Ραδιόφωνο",Deep FM
 https://dirxiph.amgradio.ru/DeepFM?dirxiph
-#EXTINF:-1 tvg-logo="https://breaking-bass.ru/wp-content/uploads/2024/05/bb-air-logo-1.png" group-title="Ραδιόφωνο",Breaking Bass Air
-https://aircast.breaking-bass.ru:8443/air
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Звезда
-https://icecast-zvezda.mediacdn.ru/radio/zvezda/zvezda_128
+#EXTINF:-1 tvg-logo="https://radiokniga.com/rk.ico" group-title="Ραδιόφωνο",Радио Книга
+http://bookradio.hostingradio.ru:8069/fm
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Маруся ФМ
+https://listen.vdfm.ru:8000/marusya
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",РЕТРО ХИТ - RETRO HIT
+http://retro.volna.top/Retro
+#EXTINF:-1 tvg-logo="https://discomagic.ru/apple-touch-icon.png" group-title="Ραδιόφωνο",Disco Magic - Новогоднее
+https://radio.discomagic.ru/mood-novogodnee
+#EXTINF:-1 tvg-logo="https://www.nashe.ru/favicons/apple-touch-icon.png" group-title="Ραδιόφωνο",Nashe Radio
+http://nashe1.hostingradio.ru/nashe-128.mp3
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Best Deep FM
 http://myradio24.org/5129_320
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Звезда
+https://icecast-zvezda.mediacdn.ru/radio/zvezda/zvezda_128
 #EXTINF:-1 tvg-logo="https://1000hit.ru/wp-content/uploads/elementor/thumbs/1000logo-qpueqzy2e63fp60e4sr3sfn0ao6habtfhem41brnr4.png" group-title="Ραδιόφωνο",1000 HITS RADIO
 https://stream.1000hit.ru:8000/stream128
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",ДИСКОТЕКА 90-Х
-https://radiorecord.hostingradio.ru/sd9096.aacp?0968d4a7
-#EXTINF:-1 tvg-logo="https://cdn2.101.ru/proxy/vardata/modules/channel/dynamics/personal/178/1785788.jpg?w=300&h=300&pos=center&t=1681310271" group-title="Ραδιόφωνο",ABBA Radio
-https://pub0102.101.ru:8443/stream/personal/aacp/64/1785788
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Club Hits 2000s
-https://radio.retrolan.party:8000/radio.mp3
-#EXTINF:-1 tvg-logo="https://im.kommersant.ru/contentflex/images/favicons2020/apple-touch-icon-120.png" group-title="Ραδιόφωνο",комерсант (Kommersant FM) 93.6 Moscow
-http://kommersant77.hostingradio.ru:8016/kommersant64.mp3
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Radio of Russia - Moscow
-https://icecast-vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps
-#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Михаил Круг Радио
-https://stream.pcradio.ru/Michail_Krug-hi
-#EXTINF:-1 tvg-logo="https://c22.radioboss.fm/w/artwork/144.jpg" group-title="Ραδιόφωνο",Radio Gameplay
-https://c22.radioboss.fm:8144/GamePlay
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио 7 на семи холмах
-http://radio7server.streamr.ru:8040/radio7256.mp3
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Russian Punk rock
+http://79.120.77.11:8000/punkru
+#EXTINF:-1 tvg-logo="https://breaking-bass.ru/wp-content/uploads/2024/05/bb-air-logo-1.png" group-title="Ραδιόφωνο",Breaking Bass Air
+https://aircast.breaking-bass.ru:8443/air
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Новогоднее радио
 https://s3.radiostreams.ru/novogodneeradio
 #EXTINF:-1 tvg-logo="https://www.radiorecord.ru/icons/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Record - Russian Hits
 https://radiorecord.hostingradio.ru/russianhits96.aacp
-#EXTINF:-1 tvg-logo="https://deepinspace.ru/wp-content/uploads/2024/12/logo500.jpg" group-title="Ραδιόφωνο",DEEP IN SPACE
-https://stream.drugradio.ru:8020/stream128
-#EXTINF:-1 tvg-logo="https://play.google.com/favicon.ico" group-title="Ραδιόφωνο",Soloviev FM
-https://solovievfm.hostingradio.ru/solovievfm32.aacp
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/2/26/Govoritmsk_radio.jpeg/200px-Govoritmsk_radio.jpeg" group-title="Ραδιόφωνο",Говорит Москва
-http://media.govoritmoskva.ru:8880/ru64.mp3
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",ДИСКОТЕКА 90-Х
+https://radiorecord.hostingradio.ru/sd9096.aacp?0968d4a7
+#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Михаил Круг Радио
+https://stream.pcradio.ru/Michail_Krug-hi
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",ХИТ FM
+https://hitfm.hostingradio.ru/hitfm128.mp3?48c22b78
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио Монте-Карло
 https://mc-mcgold.hostingradio.ru/mcgold96.aacp
-#EXTINF:-1 tvg-logo="https://api.radioplayer.ru/images/energy_colored.svg" group-title="Ραδιόφωνο",NRJ Russia
-https://srv02.gpmradio.ru:8443/stream/air/aac/64/99
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Radio of Russia - Moscow
+https://icecast-vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps
+#EXTINF:-1 tvg-logo="https://c22.radioboss.fm/w/artwork/144.jpg" group-title="Ραδιόφωνο",Radio Gameplay
+https://c22.radioboss.fm:8144/GamePlay
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Nightwave Plaza
+https://radio.plaza.one/ogg
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/2/26/Govoritmsk_radio.jpeg/200px-Govoritmsk_radio.jpeg" group-title="Ραδιόφωνο",Говорит Москва
+http://media.govoritmoskva.ru:8880/ru64.mp3
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио 7 на семи холмах
+http://radio7server.streamr.ru:8040/radio7256.mp3
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио Шансон - Radio Shanson
 http://chanson.hostingradio.ru:8041/chanson256.mp3
+#EXTINF:-1 tvg-logo="https://play.google.com/favicon.ico" group-title="Ραδιόφωνο",Soloviev FM
+https://solovievfm.hostingradio.ru/solovievfm32.aacp
+#EXTINF:-1 tvg-logo="https://sun9-27.userapi.com/impf/c841322/v841322516/5f256/VE9h-yZqVmE.jpg?size=478x477&quality=96&sign=7e93962ff9959abc16c587e11ff34a34&type=album" group-title="Ραδιόφωνο",Радио Ностальжи Россия
+https://listen7.myradio24.com/alexx333
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Club Hits 2000s
+https://radio.retrolan.party:8000/radio.mp3
+#EXTINF:-1 tvg-logo="https://deepinspace.ru/wp-content/uploads/2024/12/logo500.jpg" group-title="Ραδιόφωνο",DEEP IN SPACE
+https://stream.drugradio.ru:8020/stream128
+#EXTINF:-1 tvg-logo="https://radiorecord.ru/icons/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Record Trancehouse
+https://radiorecord.hostingradio.ru/trancehouse96.aacp
+#EXTINF:-1 tvg-logo="https://cdn2.101.ru/proxy/vardata/modules/channel/dynamics/personal/178/1785788.jpg?w=300&h=300&pos=center&t=1681310271" group-title="Ραδιόφωνο",ABBA Radio
+https://pub0102.101.ru:8443/stream/personal/aacp/64/1785788
+#EXTINF:-1 tvg-logo="https://im.kommersant.ru/contentflex/images/favicons2020/apple-touch-icon-120.png" group-title="Ραδιόφωνο",комерсант (Kommersant FM) 93.6 Moscow
+http://kommersant77.hostingradio.ru:8016/kommersant64.mp3
+#EXTINF:-1 tvg-logo="https://www.veseloeradio.ru/design/images/assets/img/icons/touch-icon-ipad.png" group-title="Ραδιόφωνο",Юмор FM
+http://pub0101.101.ru:8000/stream/air/aac/64/102
+#EXTINF:-1 tvg-logo="https://cdn-st1.smotrim.ru/smotrimru/i/favicon/apple-touch-icon-120x120.png" group-title="Ραδιόφωνο",Вести ФМ
+https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_64kbps
+#EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/relax-fm-smooth-jazz.jpg" group-title="Ραδιόφωνο",Relax FM Smooth Jazz
+https://pub0201.101.ru/stream/trust/mp3/128/31?
+#EXTINF:-1 tvg-logo="https://liquiddnbstation.ucoz.net/favicon.ico" group-title="Ραδιόφωνο",Liquid DnB Station
+http://95.47.244.172:8000/live
+#EXTINF:-1 tvg-logo="https://disco-radio.ru/logo-se512.jpg" group-title="Ραδιόφωνο",Радио Советская эстрада
+https://evcast.mediacp.eu:2075/stream
+#EXTINF:-1 tvg-logo="https://i.1.creatium.io/5f/9c/2c/4e16165627237138cbc3273f76782d56f9/196x196/favicon.png" group-title="Ραδιόφωνο",Спокойное радио
+https://listen1.myradio24.com/6262
+#EXTINF:-1 tvg-logo="https://www.radiorecord.ru/icons/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Record - Russian Gold
+https://radiorecord.hostingradio.ru/russiangold96.aacp
+#EXTINF:-1 tvg-logo="https://api.radioplayer.ru/images/energy_colored.svg" group-title="Ραδιόφωνο",NRJ Russia
+https://srv02.gpmradio.ru:8443/stream/air/aac/64/99
+#EXTINF:-1 tvg-logo="https://www.radiobells.com/stations/recordarmin.webp" group-title="Ραδιόφωνο",Armin van Buuren (Record)
+https://radiorecord.hostingradio.ru/armin96.aacp
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Зимнее Любимое
+https://rr-zimlub.hostingradio.ru/zimlub96.aacp
+#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA IV] Vice City FM [GTARadio.net]
+https://audio.gtaradio.net/4/vcfm
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Enigmatic 3 - Magnetic Chillout
+http://radio.enigmatic.su:8050/radio
 #EXTINF:-1 tvg-logo="http://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png" group-title="Ραδιόφωνο",Радио Рекорд Russian Mix
 http://radiorecord.hostingradio.ru/rus96.aacp
 #EXTINF:-1 tvg-logo="https://relax-fm.ru/design/images/img_for_design/icons/touch-icon-ipad.png" group-title="Ραδιόφωνο",=- Relax-FM -=
 http://ic4.101.ru:8000/stream/air/aac/64/200
-#EXTINF:-1 tvg-logo="https://www.veseloeradio.ru/design/images/assets/img/icons/touch-icon-ipad.png" group-title="Ραδιόφωνο",Юмор FM
-http://pub0101.101.ru:8000/stream/air/aac/64/102
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",ХИТ FM
-https://hitfm.hostingradio.ru/hitfm128.mp3?48c22b78
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Russian Punk rock
-http://79.120.77.11:8000/punkru
-#EXTINF:-1 tvg-logo="https://sun9-27.userapi.com/impf/c841322/v841322516/5f256/VE9h-yZqVmE.jpg?size=478x477&quality=96&sign=7e93962ff9959abc16c587e11ff34a34&type=album" group-title="Ραδιόφωνο",Радио Ностальжи Россия
-https://listen7.myradio24.com/alexx333
-#EXTINF:-1 tvg-logo="https://cdn-st1.smotrim.ru/smotrimru/i/favicon/apple-touch-icon-120x120.png" group-title="Ραδιόφωνο",Вести ФМ
-https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_64kbps
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Nightwave Plaza
-https://radio.plaza.one/ogg
-#EXTINF:-1 tvg-logo="https://radiorecord.ru/icons/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Record Trancehouse
-https://radiorecord.hostingradio.ru/trancehouse96.aacp
-#EXTINF:-1 tvg-logo="https://101.ru/proxy/vardata/modules/channel/image/d48662c7b190a9462bbc2737b863e07c.png" group-title="Ραδιόφωνο",101.ru Modern Talking
-https://srv01.gpmradio.ru/stream/pro/aac/64/115
-#EXTINF:-1 tvg-logo="https://disco-radio.ru/logo-se512.jpg" group-title="Ραδιόφωνο",Радио Советская эстрада
-https://evcast.mediacp.eu:2075/stream
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио России (Radio Russia)
-http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_128kbps
-#EXTINF:-1 tvg-logo="https://i.1.creatium.io/5f/9c/2c/4e16165627237138cbc3273f76782d56f9/196x196/favicon.png" group-title="Ραδιόφωνο",Спокойное радио
-https://listen1.myradio24.com/6262
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Russian Lounge
-https://muzdolet.com/radio.mp3
-#EXTINF:-1 tvg-logo="https://liquiddnbstation.ucoz.net/favicon.ico" group-title="Ραδιόφωνο",Liquid DnB Station
-http://95.47.244.172:8000/live
-#EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/relax-fm-smooth-jazz.jpg" group-title="Ραδιόφωνο",Relax FM Smooth Jazz
-https://pub0201.101.ru/stream/trust/mp3/128/31?
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Enigmatic 3 - Magnetic Chillout
-http://radio.enigmatic.su:8050/radio
-#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA IV] Vice City FM [GTARadio.net]
-https://audio.gtaradio.net/4/vcfm
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Русское Радио: Русский Рок
-https://rmg.hostingradio.ru:80/russkijrok96.aacp
-#EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/drnostalgy.png" group-title="Ραδιόφωνο",Ностальгия - Дорожное радио
-http://stream1.hostingradio.ru:8010/19_mp3_128
-#EXTINF:-1 tvg-logo="https://www.radiogrom.com/paint_new/logo_big/radio-retro-fm-80e.jpg" group-title="Ραδιόφωνο",Ретро FM 80e
-https://retro80.hostingradio.ru:8025/retro80-128.mp3
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",DFM
-https://dfm.hostingradio.ru/dfm96.aacp?0.28225617725168517
-#EXTINF:-1 tvg-logo="https://cdn.iz.ru/profiles/portal/themes/purple/images/favicons/apple-icon.png" group-title="Ραδιόφωνο",Известия ТВ (звук)
-https://hls-igi.cdnvideo.ru/igi/radio1/tracks-a1/mono.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",вести фм (Vesti FM)
-http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_64kbps
-#EXTINF:-1 tvg-logo="https://www.radiobells.com/stations/recordarmin.webp" group-title="Ραδιόφωνο",Armin van Buuren (Record)
-https://radiorecord.hostingradio.ru/armin96.aacp
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Sputnik Arabic
-https://icecast-rian.cdnvideo.ru/voicearb
-#EXTINF:-1 tvg-logo="https://101.ru/proxy/vardata/modules/channel/image/93306a074917ec60accd66162266477b.png" group-title="Ραδιόφωνο",101.ru Michael Jackson
-https://srv01.gpmradio.ru/stream/pro/aac/64/52
-#EXTINF:-1 tvg-logo="https://onlineradiobox.me/media180/radio-zabitaya-kasseta.webp" group-title="Ραδιόφωνο",Радио Забытая Кассета
-https://casseta-disco.ru:6275/stream?x=1711899723831
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Зимнее Любимое
-https://rr-zimlub.hostingradio.ru/zimlub96.aacp
-#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Сергей Трофимов
-https://stream.pcradio.ru/Sergej_trofimov-hi
 #EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Гарик Сукачёв
 https://stream.pcradio.ru/Garik_Sukachov-hi
-#EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/a-state-of-trance-radio" group-title="Ραδιόφωνο",A State of Trance - Record
-https://radiorecord.hostingradio.ru/asot96.aacp
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Radio Monte Carlo - Bossa Nova
-https://mc-mcbossa.hostingradio.ru/mcbossa96.aacp?listening-from-radio-garden=1645969315
-#EXTINF:-1 tvg-logo="https://radiozvezda.ru/_next/static/media/apple-touch-icon-120x120-precomposed.e280aea4.png" group-title="Ραδιόφωνο",Звезда 95.6 FM
-https://radio.mediacdn.ru/radio/zvezda/zvezda_96
-#EXTINF:-1 tvg-logo="https://www.radiorecord.ru/icons/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Record - Russian Gold
-https://radiorecord.hostingradio.ru/russiangold96.aacp
-#EXTINF:-1 tvg-logo="https://radio-onliner.ru/assets/images/radio/radio-vysockij.png" group-title="Ραδιόφωνο",Высоцкий
-https://rr-vysockij.hostingradio.ru/vysockij96.aacp
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",DFM - Vocal Trance
-https://dfm-trance.hostingradio.ru/trance96.aacp
-#EXTINF:-1 tvg-logo="https://im.kommersant.ru/contentflex/images/favicons2020/apple-touch-icon-120.png" group-title="Ραδιόφωνο",Коммерсантъ FM 93.6
-https://kommersant77.hostingradio.ru:8085/kommersant128.mp3
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Comedy radio
-http://23.105.238.4/gpm-comedyradio495.aacp
-#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Виктор Цой (Кино)
-https://stream.pcradio.ru/gr_Kino-hi
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",СИБИРСКАЯ СТАНЦИЯ 2.0
-https://sibstation2.ru/listen/%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_2.0/radio.mp3
-#EXTINF:-1 tvg-logo="https://radiorecord.ru/icons/apple-touch-icon.png" group-title="Ραδιόφωνο",Радио Рекорд Супердискотека 90-х
-http://radiorecord.hostingradio.ru/sd9096.aacp
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Radio Record Hardstyle
-https://radiorecord.hostingradio.ru/teo96.aacp
-#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Чайф
-https://stream.pcradio.ru/Chaif-hi
-#EXTINF:-1 tvg-logo="https://streema.com/_ipx/f_avif,webp&q_80&s_160x160/https://static-media.streema.com/media/cache/e2/b9/e2b9f77fd2d83b6447e2bb6ebb6a9f22.jpg" group-title="Ραδιόφωνο",Eurodance 90's
-https://listen1.myradio24.com/5967
-#EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s309967/images/logod.jpg?t=1" group-title="Ραδιόφωνο",Radio Record Ambient
-http://radiorecord.hostingradio.ru/ambient96.aacp
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио Спутник
-https://icecast-rian.cdnvideo.ru/voicerus
-#EXTINF:-1 tvg-logo="https://101.ru/proxy/vardata/modules/channel/image/296e04f171392830df1ac1c183ea817f.png" group-title="Ραδιόφωνο",101.ru ABBA
-https://srv01.gpmradio.ru/stream/pro/aac/64/104
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Made In Russia Dance Radio
-https://listen7.myradio24.com/9083
-#EXTINF:-1 tvg-logo="https://volna.top/logoradio/rusrock.svg" group-title="Ραδιόφωνο",Russian Rock - РУССКИЙ РОК - AMG Radio
-https://dirxiph.amgradio.ru/RusRock
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Relax FM christmas
-https://pub0101.101.ru/stream/trust/mp3/128/258
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радиостация Маяк Москва 128kbs
-http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Питер FM - Санкт-Петербург 100.9 МГц
-http://icecast-piterfm.cdnvideo.ru/piterfm
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE_%D0%A0%D0%B5%D0%BA%D0%BE%D1%80%D0%B4_%282015%29.jpg" group-title="Ραδιόφωνο",Radiorecord.RU /techno
-https://radiorecord.hostingradio.ru/techno96.aacp
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",101.ru Trance
-http://pub0101.101.ru:8000/stream/trust/mp3/128/19?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpcCI6Ijc5LjI1My4xMy43MSIsInVzZXJhZ2VudCI6Ik1vemlsbGFcLzUuMCAoWDExOyBMaW51eCB4ODZfNjQ7IHJ2Ojk0LjApIEdlY2tvXC8yMDEwMDEwMSBGaXJlZm94XC85NC4wIiwidWlkX2NoYW5uZWwiOiIxOSIsInR5cGVfY2hhbm5lbCI6ImNoYW5uZWwiLCJleHAiOjE2MzY4ODYwMzJ9.0vfq2B5eNRtuEwE42pHUS9Sf_GosTmrQs0aHcPvbFj8
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Русское Радио: Русский Рок
+https://rmg.hostingradio.ru:80/russkijrok96.aacp
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Russian Lounge
+https://muzdolet.com/radio.mp3
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",DFM
+https://dfm.hostingradio.ru/dfm96.aacp?0.28225617725168517
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Sputnik Arabic
+https://icecast-rian.cdnvideo.ru/voicearb
+#EXTINF:-1 tvg-logo="https://www.radiogrom.com/paint_new/logo_big/radio-retro-fm-80e.jpg" group-title="Ραδιόφωνο",Ретро FM 80e
+https://retro80.hostingradio.ru:8025/retro80-128.mp3
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио России (Radio Russia)
+http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_128kbps
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",вести фм (Vesti FM)
+http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_64kbps
+#EXTINF:-1 tvg-logo="https://101.ru/proxy/vardata/modules/channel/image/d48662c7b190a9462bbc2737b863e07c.png" group-title="Ραδιόφωνο",101.ru Modern Talking
+https://srv01.gpmradio.ru/stream/pro/aac/64/115
+#EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/drnostalgy.png" group-title="Ραδιόφωνο",Ностальгия - Дорожное радио
+http://stream1.hostingradio.ru:8010/19_mp3_128
+#EXTINF:-1 tvg-logo="https://cdn.iz.ru/profiles/portal/themes/purple/images/favicons/apple-icon.png" group-title="Ραδιόφωνο",Известия ТВ (звук)
+https://hls-igi.cdnvideo.ru/igi/radio1/tracks-a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.ZpDxYw69IWSE3CCrAHa7XQHaHa%3Fr%3D0%26pid%3DApi&f=1&ipt=ac5f6255864f664ac8eb51407a05bd567ddf9f15ab834acef49c6f92ef69a756&ipo=images" group-title="Ραδιόφωνο",101.ru Музыка и песни из советских фильмов
 https://pub0102.101.ru:8443/stream/personal/aacp/64/661332?
-#EXTINF:-1 tvg-logo="https://www.radiobells.com/stations/relaxfminstrumental.webp" group-title="Ραδιόφωνο",Relax FM Instrumental
-https://pub0201.101.ru/stream/pro/aac/64/28?
-#EXTINF:-1 tvg-logo="http://www.radiorecord.ru/icons/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Record Synthwave
-http://radiorecord.hostingradio.ru/synth96.aacp
-#EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/rodnyie-nulevyie-rusradio.jpg" group-title="Ραδιόφωνο",Родные Нулевые - Русское Радио
-https://rr-00.hostingradio.ru/rr0096.aacp
-#EXTINF:-1 tvg-logo="http://liveam.tv/img/2494.jpg" group-title="Ραδιόφωνο",Europa Plus
-http://ep256.hostingradio.ru:8052/europaplus256.mp3
-#EXTINF:-1 tvg-logo="https://www.rockfm.ru/favicons/apple-touch-icon.png" group-title="Ραδιόφωνο",Rock FM
-https://nashe1.hostingradio.ru:80/rock-128.mp3?wcid=10ed2ab6-e2e8-4384-aca0-34a1a6cbbc6e&stationId=rock-main
+#EXTINF:-1 tvg-logo="https://onlineradiobox.me/media180/radio-zabitaya-kasseta.webp" group-title="Ραδιόφωνο",Радио Забытая Кассета
+https://casseta-disco.ru:6275/stream?x=1711899723831
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Comedy radio
+http://23.105.238.4/gpm-comedyradio495.aacp
+#EXTINF:-1 tvg-logo="https://streema.com/_ipx/f_avif,webp&q_80&s_160x160/https://static-media.streema.com/media/cache/e2/b9/e2b9f77fd2d83b6447e2bb6ebb6a9f22.jpg" group-title="Ραδιόφωνο",Eurodance 90's
+https://listen1.myradio24.com/5967
+#EXTINF:-1 tvg-logo="https://im.kommersant.ru/contentflex/images/favicons2020/apple-touch-icon-120.png" group-title="Ραδιόφωνο",Коммерсантъ FM 93.6
+https://kommersant77.hostingradio.ru:8085/kommersant128.mp3
+#EXTINF:-1 tvg-logo="https://radio-onliner.ru/assets/images/radio/radio-vysockij.png" group-title="Ραδιόφωνο",Высоцкий
+https://rr-vysockij.hostingradio.ru/vysockij96.aacp
+#EXTINF:-1 tvg-logo="https://volna.top/logoradio/rusrock.svg" group-title="Ραδιόφωνο",Russian Rock - РУССКИЙ РОК - AMG Radio
+https://dirxiph.amgradio.ru/RusRock
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Radio 7 Moscow
 https://emgregion.hostingradio.ru:8064/moscow.radio7.mp3
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Radio Record Phonk
-http://radiorecord.hostingradio.ru/phonk96.aacp
-#EXTINF:-1 tvg-logo="https://s.bfm.ru/images/main_logo.png" group-title="Ραδιόφωνο",BFM.ru
-https://bfm.hostingradio.ru:9075/fm
-#EXTINF:-1 tvg-logo="https://get-radio.sipout.ai/cover/wave/newyear.png" group-title="Ραδιόφωνο",get.radio — Новый год
-https://get-radio.sipout.ai/stream/newyear.mp3
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Deep One
-https://stream.deep1.ru/deep1mp3
-#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA:III] Game Radio [GTARadio.net]
-https://audio.gtaradio.net/3/game
-#EXTINF:-1 tvg-logo="https://fm-24.ru/assets/image/radio/180/ruhitnew.jpg" group-title="Ραδιόφωνο",Русский Хит
-https://air2.volna.top/RusHit-MSK
-#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA IV] Liberty City Hardcore [GTARadio.net]
-https://audio.gtaradio.net/4/hardcore
-#EXTINF:-1 tvg-logo="https://cdnn11.img.sputnik.by/i/favicon/favicon-120x120.png" group-title="Ραδιόφωνο",Sputnik News Belarussian
-https://nfw.ria.ru/flv/audio.aspx?ID=68862011&amp;type=mp3
-#EXTINF:-1 tvg-logo="http://radcap.ru/favicon.ico" group-title="Ραδιόφωνο",Radio Caprice - Arabic Pop
-http://79.120.39.202:8000/arabicpop
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Radio Monte Carlo - Bossa Nova
+https://mc-mcbossa.hostingradio.ru/mcbossa96.aacp?listening-from-radio-garden=1645969315
+#EXTINF:-1 tvg-logo="https://www.radiobells.com/stations/relaxfminstrumental.webp" group-title="Ραδιόφωνο",Relax FM Instrumental
+https://pub0201.101.ru/stream/pro/aac/64/28?
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио Спутник
+https://icecast-rian.cdnvideo.ru/voicerus
+#EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/a-state-of-trance-radio" group-title="Ραδιόφωνο",A State of Trance - Record
+https://radiorecord.hostingradio.ru/asot96.aacp
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Relax FM christmas
+https://pub0101.101.ru/stream/trust/mp3/128/258
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",СИБИРСКАЯ СТАНЦИЯ 2.0
+https://sibstation2.ru/listen/%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_2.0/radio.mp3
+#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Сергей Трофимов
+https://stream.pcradio.ru/Sergej_trofimov-hi
+#EXTINF:-1 tvg-logo="https://radiozvezda.ru/_next/static/media/apple-touch-icon-120x120-precomposed.e280aea4.png" group-title="Ραδιόφωνο",Звезда 95.6 FM
+https://radio.mediacdn.ru/radio/zvezda/zvezda_96
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Made In Russia Dance Radio
+https://listen7.myradio24.com/9083
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радиостация Маяк Москва 128kbs
+http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",HIP HOP RADIO
 https://tntradio.hostingradio.ru:8027/hhr128.mp3
-#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",нафталин fm
-https://radiorecord.hostingradio.ru/naft96.aacp
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Бизнес FM — Business Fm (Moscow)
-https://bfm.hostingradio.ru/bfm256.mp3?radiostatistica=bfmru
-#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Радио Родных Дорог
-https://stream1.radiord.ru:8000/live128.mp3
-#EXTINF:-1 tvg-logo="https://101.ru/proxy/vardata/modules/channel/image/8700bf0eb42cee25219de44034753570.jpg" group-title="Ραδιόφωνο",101.ru Enigma
-https://srv01.gpmradio.ru/stream/pro/aac/64/175
-#EXTINF:-1 tvg-logo="http://www.silver.ru/favicon.ico" group-title="Ραδιόφωνο",Серебряный дождь
-http://213.59.4.27:8000/silver128.mp3
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Radio Maximum - Heavy 80s
-https://maximum80.hostingradio.ru/max8096.aacp
-#EXTINF:-1 tvg-logo="https://station.ru/resize_130x130/uploads/10/2a/7264f6f1da34f2365c2395dc42ab.png" group-title="Ραδιόφωνο",MonteCarlo Chill-Lounge
-https://mc-chilllonge.hostingradio.ru/chilllonge96.aacp
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Enigmatic 3 Magnetic Chill out (256 kbps)
-https://radio.enigmatic.su:8005/radio?x=1738166302438
-#EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/radio-sovetskaya-estrada.png" group-title="Ραδιόφωνο",Советская эстрада
-https://evcast.mediacp.eu:2070/stream
-#EXTINF:-1 tvg-logo="https://topradio.mobi/screen/1697869457-jenskii-stendap-comedy-radio-moskva-rossiya.jpg" group-title="Ραδιόφωνο",Женский Stand Up
-https://pub0102.101.ru:8443/stream/pro/aac/64/448
-#EXTINF:-1 tvg-logo="https://www.musicaldecadence.ru/conf/img/apple-touch-icon.png" group-title="Ραδιόφωνο",Musical Decadence Radio
-https://stream.musicaldecadence.ru/live
-#EXTINF:-1 tvg-logo="http://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png" group-title="Ραδιόφωνο",Радио Рекорд (основной канал)
-http://radiorecord.hostingradio.ru/rr_main96.aacp
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Юмор ФМ
-https://fed.fmplay.ru:8000/humor-32.aac
-#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA IV] Liberty Rock Radio 97.8 [GTARadio.net]
-https://audio.gtaradio.net/4/liberty_rock
-#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250104_102203394.jpg?alt=media&token=e786687c-09db-4388-a55a-550a3a25b002" group-title="Ραδιόφωνο",DFM Russian Gold
-https://dfm-russiangold.hostingradio.ru/russiangold96.aacp
-#EXTINF:-1 tvg-logo="http://radcap.ru/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Caprice - Dub Techno [2]
-http://79.120.39.202:8000/dubtechno
-#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA IV] The Journey [GTARadio.net]
-https://audio.gtaradio.net/4/classical_ambient
-#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA IV] Fusion FM [GTARadio.net]
-https://audio.gtaradio.net/4/fusion_fm
-#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.vJGToPx1jKSDiQGf_4DuSAHaHa%3Fr%3D0%26pid%3DApi&f=1&ipt=2a115bf56858ef0d4064be48af615adb232c25164677ad16ea2a37da5fa7e6e7&ipo=images" group-title="Ραδιόφωνο",101.ru МИХАИЛ и ИРИНА КРУГ
-https://pub0102.101.ru:8443/stream/personal/aacp/64/931360
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Пионер FM
-https://myradio24.org/pionerfm_256
-#EXTINF:-1 tvg-logo="https://en.wikipedia.org/wiki/Special:FilePath/Логотип_группы_«Сектор_Газа».png" group-title="Ραδιόφωνο",Сектор Газа
-https://stream.pcradio.app/Sector_Gaza-hi.aac
-#EXTINF:-1 tvg-logo="https://i.scdn.co/image/ab67616d00001e027aa4f605516f3ee8e1cd7ba6" group-title="Ραδιόφωνο",Disco House Radio
-https://radiorecord.hostingradio.ru/discofunk96.aacp
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",POPFM Ретро
-https://stream.popfm-bir.ru:1150/stream
-#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA:III] Rise FM [GTARadio.net]
-https://audio.gtaradio.net/3/rise
-#EXTINF:-1 tvg-logo="http://retroclub.online/images/apple-touch-icon.png" group-title="Ραδιόφωνο",Радио Ретроклуб
-http://retroclub.hostingradio.ru/retroclub128.aacp
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Авторадио 107.7 FM
-https://online2.gkvr.ru:8001/avtoradio_mzd_64.aac
-#EXTINF:-1 tvg-logo="http://radcap.ru/stylegraf/oldschhiphop.jpg" group-title="Ραδιόφωνο",Radio Caprice - Old School Hip-Hop / Rap
-http://213.141.131.10:8002/oldschoolhiphop
-#EXTINF:-1 tvg-logo="http://www.europaplus.ru/favicon.ico" group-title="Ραδιόφωνο",Europa Plus (128 kbps)
-http://ep128.streamr.ru/
-#EXTINF:-1 tvg-logo="https://oldhit.org/img/fav/favicon180.png" group-title="Ραδιόφωνο",Radio OldHit
-https://oldhit.org:8000/
-#EXTINF:-1 tvg-logo="https://studio21.ru/favicon.png" group-title="Ραδιόφωνο",STUDIO 21
-http://icecast-studio21.cdnvideo.ru/S21cl_1r
-#EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s255374/images/logog.png?t=152330" group-title="Ραδιόφωνο",Radio Record Lo-Fi
-https://radiorecord.hostingradio.ru/lofi96.aacp
-#EXTINF:-1 tvg-logo="https://cdn-st4.rtr-vesti.ru/vh/pictures/it/119/570/3.jpg" group-title="Ραδιόφωνο",ВИА СССР
-https://pub0101.101.ru/stream/pro/aac/64/36
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",rock.irk.ru :: main-mix
-https://live.rock.irk.ru/hls/main-mix/live.m3u8
-#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA IV] Electro Choc [GTARadio.net]
-https://audio.gtaradio.net/4/dance_mix
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио ЗВЕЗДА - Центральная Россия
-https://zvezda-radio128.mediacdn.ru/radio/zvezda/zvezda_128
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",101.ru - Deep House
-https://pub0101.101.ru/stream/trust/mp3/128/173
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Radio Caprice - Drum 'n' Bass [2]
-http://79.111.14.76:8000/drumbass
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ygdPW3d/image.png" group-title="Ραδιόφωνο",Радио МИР
-https://icecast-mirtv.cdnvideo.ru/radio_mir_256
-#EXTINF:-1 tvg-logo="http://www.cityeden.info/_si/0/05750984.png" group-title="Ραδιόφωνο",ART City Radio
-https://myradio24.org/artcity
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",101.ru ДДТ
-https://pub0101.101.ru/stream/pro/aac/64/112
-#EXTINF:-1 tvg-logo="https://avatars.yandex.net/get-music-user-playlist/34120/116109732.1208.35284/m1000x1000?1659064505655&webp=false" group-title="Ραδιόφωνο",Ретро FM 70e
-http://retro70.hostingradio.ru:8025/retro70-128.mp3
-#EXTINF:-1 tvg-logo="http://radcap.ru/stylegraf/abm4.jpg" group-title="Ραδιόφωνο",Radio Caprice - Atmospheric/Ambient Black Metal
-http://79.120.39.202:8002/aabmds
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",echofm.online
-https://i1.echofm.online:8443/stream
-#EXTINF:-1 tvg-logo="https://101.ru/proxy/vardata/modules/channel/image/8700bf0eb42cee25219de44034753570.jpg" group-title="Ραδιόφωνο",101.ru Ennio Morricone
-https://srv01.gpmradio.ru/stream/pro/aac/64/395
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Авторадио - Москва (Avtoradio - Stream 3 - Moscow)
-http://23.105.238.4/gpm-avtoradio495.aacp
-#EXTINF:-1 tvg-logo="https://radiocenter.pro/files/stations/1478/italo-disco-101-md.webp" group-title="Ραδιόφωνο",101.ru Italo Disco
-https://srv01.gpmradio.ru/stream/pro/aac/64/161
-#EXTINF:-1 tvg-logo="https://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Record HQ
-https://air.unmixed.ru/record320
+#EXTINF:-1 tvg-logo="https://101.ru/proxy/vardata/modules/channel/image/93306a074917ec60accd66162266477b.png" group-title="Ραδιόφωνο",101.ru Michael Jackson
+https://srv01.gpmradio.ru/stream/pro/aac/64/52
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Radio Record Hardstyle
+https://radiorecord.hostingradio.ru/teo96.aacp
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Radio Record Phonk
+http://radiorecord.hostingradio.ru/phonk96.aacp
+#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Чайф
+https://stream.pcradio.ru/Chaif-hi
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",DFM - Vocal Trance
+https://dfm-trance.hostingradio.ru/trance96.aacp
 #EXTINF:-1 tvg-logo="https://www.radiorecord.ru/icons/apple-touch-icon.png" group-title="Ραδιόφωνο",Record Chill House
 https://radiorecord.hostingradio.ru/chillhouse96.aacp
-#EXTINF:-1 tvg-logo="https://www.publicsante.com/BIENVENU/LOGO%20REPLAY%20NEWS-RU.png" group-title="Ραδιόφωνο",REPLAY NEWS - Русский
-https://replaynewsru.ice.infomaniak.ch/replaynewsru-128.mp3
-#EXTINF:-1 tvg-logo="https://glavnoeradio.ru/2610/logo/cassiopeia-nauka.webp" group-title="Ραδιόφωνο",Cassiopeia Station (Наука)
-https://stream.cassiopeia-station.ru:5125/stream
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/ru/2/28/Iskatel-logo-colors.png" group-title="Ραδιόφωνο",Искатель
-http://iskatel.hostingradio.ru:8015/iskatel-128.mp3
-#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",гоп фм
-https://radiorecord.hostingradio.ru/gop96.aacp
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",НОВОЕ РАДИО
-http://stream.newradio.ru/moscow.novoe.aacp
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Вечеринка для старого
-https://myradio24.org/1054
-#EXTINF:-1 tvg-logo="https://i.imgur.com/t1KqoqK.png" group-title="Ραδιόφωνο",Classical Baroque - Caprice
-http://79.111.14.76:8002/baroque
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Дождь ТВ (Звук)
-https://wl.tvrain.tv/transcode/ses_audio_only/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Cовременная зарубежная музыка в стиле House - Trance - Chillout и Lounge
-https://a1.radioheart.ru:9019/liferadioru
-#EXTINF:-1 tvg-logo="https://www.nashe.ru/favicons/apple-touch-icon.png" group-title="Ραδιόφωνο",НАШЕ Радио Тюмень
-http://nashe1.hostingradio.ru/nashe-256
+#EXTINF:-1 tvg-logo="https://fm-24.ru/assets/image/radio/180/ruhitnew.jpg" group-title="Ραδιόφωνο",Русский Хит
+https://air2.volna.top/RusHit-MSK
+#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA:III] Game Radio [GTARadio.net]
+https://audio.gtaradio.net/3/game
+#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Виктор Цой (Кино)
+https://stream.pcradio.ru/gr_Kino-hi
+#EXTINF:-1 tvg-logo="http://radcap.ru/favicon.ico" group-title="Ραδιόφωνο",Radio Caprice - Arabic Pop
+http://79.120.39.202:8000/arabicpop
+#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",нафталин fm
+https://radiorecord.hostingradio.ru/naft96.aacp
+#EXTINF:-1 tvg-logo="https://s.bfm.ru/images/main_logo.png" group-title="Ραδιόφωνο",BFM.ru
+https://bfm.hostingradio.ru:9075/fm
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Авторадио - Москва (Avtoradio - Stream 3 - Moscow)
+http://23.105.238.4/gpm-avtoradio495.aacp
 #EXTINF:-1 tvg-logo="https://lounge.luxury/img/apple-touch-icon.png" group-title="Ραδιόφωνο",Luxury Lounge Radio - Chillwave - Retrowave - Synthwave
 http://188.40.109.114:8000/ices2
-#EXTINF:-1 tvg-logo="http://radcap.ru/graf2/rclogo.png" group-title="Ραδιόφωνο",Radio Caprice - Future Garage / Chillstep / Deep / Post Dubstep
-http://79.120.39.202:8002/futuregarage
-#EXTINF:-1 tvg-logo="http://radcap.ru/apple-touch-icon.png" group-title="Ραδιόφωνο",J-Rock (Japanese Rock Music)
-http://79.111.119.111:8000/jrock
-#EXTINF:-1 tvg-logo="https://radiojazzfm.ru/favicons/apple-touch-icon.png" group-title="Ραδιόφωνο",Радио Джаз 89.1FM
-http://jazz.streamr.ru/jazz-128.mp3
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио Сектор / Sector SPACE (flac)
-http://89.223.45.5:8000/space-flac
-#EXTINF:-1 tvg-logo="https://media.pcradio.app/media/logos/180/1006512/logo_PtJSnPVz68.jpg?v=20260529-media-restore" group-title="Ραδιόφωνο",Boney M
-https://stream.pcradio.ru/BoneyM-hi
-#EXTINF:-1 tvg-logo="https://pcradio.ru/images/stations/61b09ce6176d0.jpg" group-title="Ραδιόφωνο",Дорожное Радио Танцы по-русски
-https://dorognoe.hostingradio.ru:8000/dorognoe1945.mp3
-#EXTINF:-1 tvg-logo="https://dfm.ru/uploads/favicon.ico" group-title="Ραδιόφωνο",DFM - Pop Dance
-https://dfm-popdance.hostingradio.ru/popdance96.aacp
-#EXTINF:-1 tvg-logo="https://radiorecord.ru/icons/apple-touch-icon.png" group-title="Ραδιόφωνο",Record Minimal
-https://radiorecord.hostingradio.ru/mini96.aacp
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Питер FM - Санкт-Петербург 100.9 МГц
+http://icecast-piterfm.cdnvideo.ru/piterfm
+#EXTINF:-1 tvg-logo="http://www.cityeden.info/_si/0/05750984.png" group-title="Ραδιόφωνο",ART City Radio
+https://myradio24.org/artcity
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Юмор ФМ
+https://fed.fmplay.ru:8000/humor-32.aac
+#EXTINF:-1 tvg-logo="http://liveam.tv/img/2494.jpg" group-title="Ραδιόφωνο",Europa Plus
+http://ep256.hostingradio.ru:8052/europaplus256.mp3
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE_%D0%A0%D0%B5%D0%BA%D0%BE%D1%80%D0%B4_%282015%29.jpg" group-title="Ραδιόφωνο",Radiorecord.RU /techno
+https://radiorecord.hostingradio.ru/techno96.aacp
+#EXTINF:-1 tvg-logo="https://www.rockfm.ru/favicons/apple-touch-icon.png" group-title="Ραδιόφωνο",Rock FM
+https://nashe1.hostingradio.ru:80/rock-128.mp3?wcid=10ed2ab6-e2e8-4384-aca0-34a1a6cbbc6e&stationId=rock-main
+#EXTINF:-1 tvg-logo="https://avatars.yandex.net/get-music-user-playlist/34120/116109732.1208.35284/m1000x1000?1659064505655&webp=false" group-title="Ραδιόφωνο",Ретро FM 70e
+http://retro70.hostingradio.ru:8025/retro70-128.mp3
+#EXTINF:-1 tvg-logo="https://radiorecord.ru/icons/apple-touch-icon.png" group-title="Ραδιόφωνο",Радио Рекорд Супердискотека 90-х
+http://radiorecord.hostingradio.ru/sd9096.aacp
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио ЗВЕЗДА - Центральная Россия
+https://zvezda-radio128.mediacdn.ru/radio/zvezda/zvezda_128
+#EXTINF:-1 tvg-logo="https://www.musicaldecadence.ru/conf/img/apple-touch-icon.png" group-title="Ραδιόφωνο",Musical Decadence Radio
+https://stream.musicaldecadence.ru/live
+#EXTINF:-1 tvg-logo="https://get-radio.sipout.ai/cover/wave/newyear.png" group-title="Ραδιόφωνο",get.radio — Новый год
+https://get-radio.sipout.ai/stream/newyear.mp3
+#EXTINF:-1 tvg-logo="https://101.ru/proxy/vardata/modules/channel/image/8700bf0eb42cee25219de44034753570.jpg" group-title="Ραδιόφωνο",101.ru Enigma
+https://srv01.gpmradio.ru/stream/pro/aac/64/175
+#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA IV] Liberty Rock Radio 97.8 [GTARadio.net]
+https://audio.gtaradio.net/4/liberty_rock
+#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Радио Эрмитаж Санкт-Петербург 90.1 FM
+https://hermitage.hostingradio.ru/hermitage128.mp3
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Авторадио 107.7 FM
+https://online2.gkvr.ru:8001/avtoradio_mzd_64.aac
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",НОВОЕ РАДИО
+http://stream.newradio.ru/moscow.novoe.aacp
+#EXTINF:-1 tvg-logo="https://i.imgur.com/t1KqoqK.png" group-title="Ραδιόφωνο",Classical Baroque - Caprice
+http://79.111.14.76:8002/baroque
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Бизнес FM — Business Fm (Moscow)
+https://bfm.hostingradio.ru/bfm256.mp3?radiostatistica=bfmru
+#EXTINF:-1 tvg-logo="https://studio21.ru/favicon.png" group-title="Ραδιόφωνο",STUDIO 21
+http://icecast-studio21.cdnvideo.ru/S21cl_1r
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Radio Maximum - Heavy 80s
+https://maximum80.hostingradio.ru/max8096.aacp
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Enigmatic 3 Magnetic Chill out (256 kbps)
+https://radio.enigmatic.su:8005/radio?x=1738166302438
+#EXTINF:-1 tvg-logo="https://en.wikipedia.org/wiki/Special:FilePath/Логотип_группы_«Сектор_Газа».png" group-title="Ραδιόφωνο",Сектор Газа
+https://stream.pcradio.app/Sector_Gaza-hi.aac
+#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA IV] Liberty City Hardcore [GTARadio.net]
+https://audio.gtaradio.net/4/hardcore
+#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA IV] The Journey [GTARadio.net]
+https://audio.gtaradio.net/4/classical_ambient
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",101.ru - Deep House
+https://pub0101.101.ru/stream/trust/mp3/128/173
+#EXTINF:-1 tvg-logo="https://www.radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Record - Christmas
+https://radiorecord.hostingradio.ru/christmas96.aacp
+#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Радио Родных Дорог
+https://stream1.radiord.ru:8000/live128.mp3
 #EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Ласковый май
 https://stream.pcradio.ru/Laskovyj_maj-hi
-#EXTINF:-1 tvg-logo="https://www.radiorecord.ru/icons/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Record - Rap Classics
-https://radiorecord.hostingradio.ru/rapclassics96.aacp
-#EXTINF:-1 tvg-logo="https://media.pcradio.app/media/logos/180/1006461/logo_bdZZ20azBG.jpg?v=20260529-media-restore" group-title="Ραδιόφωνο",Bad Boys Blue
-https://stream.pcradio.ru/Bad_Boys_Blue-hi
-#EXTINF:-1 tvg-logo="https://media.pcradio.app/media/logos/180/1006379/logo_fyXjClMehC.jpg?v=20260529-media-restore" group-title="Ραδιόφωνο",C. C. Catch
-https://stream.pcradio.ru/C_C_Catch-hi
-#EXTINF:-1 tvg-logo="http://radcap.ru/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Caprice - CHILLWAVE / HYPNAGOGIC POP / GLO-FI / VAPORWAVE
-http://79.111.119.111:8000/chillwave
-#EXTINF:-1 tvg-logo="https://res.ad/icon.png" group-title="Ραδιόφωνο",(( RES ))
-https://res.lirz.ru/listen/res/radio.mp3
-#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Ретро FM 80е
-http://retro80.hostingradio.ru:8025/retro80-128.mp3
-#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Радио хиты 90х
-https://stream.pcradio.ru/i_love_90_pcradio-hi
+#EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/rodnyie-nulevyie-rusradio.jpg" group-title="Ραδιόφωνο",Родные Нулевые - Русское Радио
+https://rr-00.hostingradio.ru/rr0096.aacp
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио Орфей - Популярная классика 256kbps
+https://channels.fonotron.ru:8000/Chan_72_256.mp3
 #EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/logo_rfm_90.png" group-title="Ραδιόφωνο",Ретро FM 90e
 http://retro90.hostingradio.ru:8025/retro90-128.mp3
-#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA IV] Jazz Nation Radio 108.5 [GTARadio.net]
-https://audio.gtaradio.net/4/jazz_nation
-#EXTINF:-1 tvg-logo="http://radcap.ru/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Caprice Indie Electronic
-http://79.111.119.111:8002/indieelectronic
+#EXTINF:-1 tvg-logo="http://retroclub.online/images/apple-touch-icon.png" group-title="Ραδιόφωνο",Радио Ретроклуб
+http://retroclub.hostingradio.ru/retroclub128.aacp
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Радио Сектор / Sector SPACE (flac)
+http://89.223.45.5:8000/space-flac
+#EXTINF:-1 tvg-logo="http://www.silver.ru/favicon.ico" group-title="Ραδιόφωνο",Серебряный дождь
+http://213.59.4.27:8000/silver128.mp3
+#EXTINF:-1 tvg-logo="http://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png" group-title="Ραδιόφωνο",Радио Рекорд (основной канал)
+http://radiorecord.hostingradio.ru/rr_main96.aacp
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Deep One
+https://stream.deep1.ru/deep1mp3
+#EXTINF:-1 tvg-logo="https://www.radiorecord.ru/icons/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Record - Rap Classics
+https://radiorecord.hostingradio.ru/rapclassics96.aacp
+#EXTINF:-1 tvg-logo="https://radiocenter.pro/files/stations/1478/italo-disco-101-md.webp" group-title="Ραδιόφωνο",101.ru Italo Disco
+https://srv01.gpmradio.ru/stream/pro/aac/64/161
+#EXTINF:-1 tvg-logo="https://media.pcradio.app/media/logos/180/1006368/logo_UlPOK6HzOQ.jpg?v=20260529-media-restore" group-title="Ραδιόφωνο",Алла Пугачева
+https://stream.pcradio.ru/Alla_Pugacheva-hi
+#EXTINF:-1 tvg-logo="https://cdnn11.img.sputnik.by/i/favicon/favicon-120x120.png" group-title="Ραδιόφωνο",Sputnik News Belarussian
+https://nfw.ria.ru/flv/audio.aspx?ID=68862011&amp;type=mp3
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Вечеринка для старого
+https://myradio24.org/1054
+#EXTINF:-1 tvg-logo="https://station.ru/resize_130x130/uploads/10/2a/7264f6f1da34f2365c2395dc42ab.png" group-title="Ραδιόφωνο",MonteCarlo Chill-Lounge
+https://mc-chilllonge.hostingradio.ru/chilllonge96.aacp
+#EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s309967/images/logod.jpg?t=1" group-title="Ραδιόφωνο",Radio Record Ambient
+http://radiorecord.hostingradio.ru/ambient96.aacp
+#EXTINF:-1 tvg-logo="http://radcap.ru/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Caprice - Rock Ballads
+http://79.120.77.11:8000/rockballads
+#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA:III] Rise FM [GTARadio.net]
+https://audio.gtaradio.net/3/rise
+#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA IV] Fusion FM [GTARadio.net]
+https://audio.gtaradio.net/4/fusion_fm
+#EXTINF:-1 tvg-logo="https://gtaradio.net/build/app/assets/favicon-S3mFENRp.ico" group-title="Ραδιόφωνο",[GTA IV] Electro Choc [GTARadio.net]
+https://audio.gtaradio.net/4/dance_mix
+#EXTINF:-1 tvg-logo="https://i.scdn.co/image/ab67616d00001e027aa4f605516f3ee8e1cd7ba6" group-title="Ραδιόφωνο",Disco House Radio
+https://radiorecord.hostingradio.ru/discofunk96.aacp
+#EXTINF:-1 tvg-logo="http://radcap.ru/apple-touch-icon.png" group-title="Ραδιόφωνο",J-Rock (Japanese Rock Music)
+http://79.111.119.111:8000/jrock
+#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Дорожное радио Санкт-Петербург 87.5 FM
+http://emgregion.hostingradio.ru:8064/spb.dorognoe.mp3
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",POPFM Ретро
+https://stream.popfm-bir.ru:1150/stream
+#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241022_204929966.jpg?alt=media&token=b32f8438-39b0-4fdd-aff6-96e778cc9bdf" group-title="Ραδιόφωνο",Comedy радио Сыктывкар 100.8 FM
+https://cast.severmedia.ru:5443/Comedy_11_01
+#EXTINF:-1 tvg-logo="http://radcap.ru/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Caprice - Dub Techno [2]
+http://79.120.39.202:8000/dubtechno
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",ЯН.ФМ Диско 90х РФ
 https://stream.laut.fm/radio90s
+#EXTINF:-1 tvg-logo="http://www.europaplus.ru/favicon.ico" group-title="Ραδιόφωνο",Europa Plus (128 kbps)
+http://ep128.streamr.ru/
+#EXTINF:-1 tvg-logo="https://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Record HQ
+https://air.unmixed.ru/record320
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Radio Caprice - Drum 'n' Bass [2]
+http://79.111.14.76:8000/drumbass
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Пионер FM
+https://myradio24.org/pionerfm_256
+#EXTINF:-1 tvg-logo="http://www.radiorecord.ru/icons/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Record Synthwave
+http://radiorecord.hostingradio.ru/synth96.aacp
+#EXTINF:-1 tvg-logo="https://glavnoeradio.ru/2610/logo/cassiopeia-nauka.webp" group-title="Ραδιόφωνο",Cassiopeia Station (Наука)
+https://stream.cassiopeia-station.ru:5125/stream
+#EXTINF:-1 tvg-logo="https://cdn-st4.rtr-vesti.ru/vh/pictures/it/119/570/3.jpg" group-title="Ραδιόφωνο",ВИА СССР
+https://pub0101.101.ru/stream/pro/aac/64/36
+#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250112_152656756.jpg?alt=media&token=2c098c2b-9993-4e58-8d4d-003685bed747" group-title="Ραδιόφωνο",Радио Спутник Санкт-Петербург 91.5 FM
+http://orig.video.ria.ru:8000/voicespb
+#EXTINF:-1 tvg-logo="http://radcap.ru/apple-touch-icon.png" group-title="Ραδιόφωνο",Radio Caprice - indian folk
+http://79.111.14.76:8000/indianfolk
+#EXTINF:-1 tvg-logo="https://mytuner.global.ssl.fastly.net/media/tvos_radios/b8qjdagwc9d8.png" group-title="Ραδιόφωνο",Radio Caprice - Celtic
+http://79.111.14.76:8000/celtic
+#EXTINF:-1 tvg-logo="https://101.ru/proxy/vardata/modules/channel/image/296e04f171392830df1ac1c183ea817f.png" group-title="Ραδιόφωνο",101.ru ABBA
+https://srv01.gpmradio.ru/stream/pro/aac/64/104
 #EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Country/folk blues - Radio Caprice
 http://79.120.77.11:8004/countryblues
+#EXTINF:-1 tvg-logo="https://media.pcradio.app/media/logos/180/1006461/logo_bdZZ20azBG.jpg?v=20260529-media-restore" group-title="Ραδιόφωνο",Bad Boys Blue
+https://stream.pcradio.ru/Bad_Boys_Blue-hi
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Cовременная зарубежная музыка в стиле House - Trance - Chillout и Lounge
+https://a1.radioheart.ru:9019/liferadioru
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",RadCap - Atmospheric Ambient Black Metal
+http://79.120.39.202:8004/aabmds
+#EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s255374/images/logog.png?t=152330" group-title="Ραδιόφωνο",Radio Record Lo-Fi
+https://radiorecord.hostingradio.ru/lofi96.aacp
+#EXTINF:-1 tvg-logo="https://metaradio.ru/gallery/Metaradio_ID.png" group-title="Ραδιόφωνο",Metaradio
+https://s2.metaradio.ru/mradio.aacp
+#EXTINF:-1 tvg-logo="http://kalina.fm/images/favicon.png" group-title="Ραδιόφωνο",Калина Красная
+http://icecast-studio21.cdnvideo.ru/KalynaK_1a
+#EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/radio-sovetskaya-estrada.png" group-title="Ραδιόφωνο",Советская эстрада
+https://evcast.mediacp.eu:2070/stream
+#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",Радио хиты 90х
+https://stream.pcradio.ru/i_love_90_pcradio-hi
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Remix FM
+http://air4.amgradio.ru/RemixFM
+#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",гоп фм
+https://radiorecord.hostingradio.ru/gop96.aacp
+#EXTINF:-1 tvg-logo="https://topradio.mobi/screen/1697869457-jenskii-stendap-comedy-radio-moskva-rossiya.jpg" group-title="Ραδιόφωνο",Женский Stand Up
+https://pub0102.101.ru:8443/stream/pro/aac/64/448
+#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.vJGToPx1jKSDiQGf_4DuSAHaHa%3Fr%3D0%26pid%3DApi&f=1&ipt=2a115bf56858ef0d4064be48af615adb232c25164677ad16ea2a37da5fa7e6e7&ipo=images" group-title="Ραδιόφωνο",101.ru МИХАИЛ и ИРИНА КРУГ
+https://pub0102.101.ru:8443/stream/personal/aacp/64/931360
+#EXTINF:-1 tvg-logo="https://media.pcradio.app/media/logos/180/1006379/logo_fyXjClMehC.jpg?v=20260529-media-restore" group-title="Ραδιόφωνο",C. C. Catch
+https://stream.pcradio.ru/C_C_Catch-hi
+#EXTINF:-1 tvg-logo="null" group-title="Ραδιόφωνο",90-е Россия
+https://stream.pcradio.ru/nineties_rus_pcradio-hi
+#EXTINF:-1 tvg-logo="https://oldhit.org/img/fav/favicon180.png" group-title="Ραδιόφωνο",Radio OldHit
+https://oldhit.org:8000/
+#EXTINF:-1 tvg-logo="https://media.pcradio.app/media/logos/180/1006512/logo_PtJSnPVz68.jpg?v=20260529-media-restore" group-title="Ραδιόφωνο",Boney M
+https://stream.pcradio.ru/BoneyM-hi
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ygdPW3d/image.png" group-title="Ραδιόφωνο",Радио МИР
+https://icecast-mirtv.cdnvideo.ru/radio_mir_256
+#EXTINF:-1 tvg-logo="https://coffee-wave.ru/img/fav/favicon180.png" group-title="Ραδιόφωνο",Coffee Wave
+https://coffee-wave.ru:8000/aac
+#EXTINF:-1 tvg-logo="http://radcap.ru/graf2/rclogo.png" group-title="Ραδιόφωνο",Radio Caprice - Future Garage / Chillstep / Deep / Post Dubstep
+http://79.120.39.202:8002/futuregarage
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Radio Ultra
+https://nashe1.hostingradio.ru/ultra-256
+#EXTINF:-1 tvg-logo="" group-title="Ραδιόφωνο",Ретро FM 80е
+http://retro80.hostingradio.ru:8025/retro80-128.mp3
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/ru/2/28/Iskatel-logo-colors.png" group-title="Ραδιόφωνο",Искатель
+http://iskatel.hostingradio.ru:8015/iskatel-128.mp3
+#EXTINF:-1 tvg-logo="https://online-red.com/images/radio-logo/sovetskie-pesni.png" group-title="Ραδιόφωνο",Сoветские песни
+https://sovetskie-pesni.ru:8005/stream
+#EXTINF:-1 tvg-logo="https://radiojazzfm.ru/favicons/apple-touch-icon.png" group-title="Ραδιόφωνο",Радио Джаз 89.1FM
+http://jazz.streamr.ru/jazz-128.mp3
