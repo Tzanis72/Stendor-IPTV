@@ -1,0 +1,317 @@
+# Κανάλια που δεν παίζουν (από scripts/check_live.py). Δεν μπαίνουν στο live.m3u.
+# 1HD Music Television (1080p) | HTTP Error 404: Not Found
+http://176.118.197.101/1HD/index.m3u8
+# 2x2 (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/2x2/index.m3u8
+# Amedia Hit (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/amedia-hit/index.m3u8
+# Ani (576p) | <urlopen error timed out>
+http://46.32.176.50/anitv/index.m3u8
+# Ani (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/Ani/index.m3u8
+# Bober (576p) | HTTP Error 503: Service Unavailable
+http://88.212.15.50/live/test_bober/playlist.m3u8
+# Bollywood HD (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/Bollywood_HD/index.m3u8
+# BRIDGE Dance (720p) [Geo-blocked] | HTTP Error 403: Forbidden
+https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
+# BRIDGE Jazz (720p) [Geo-blocked] | HTTP Error 403: Forbidden
+https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0a0390affe00013a80aa/720p.m3u8
+# BRIDGE Rap (720p) [Geo-blocked] | HTTP Error 403: Forbidden
+https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed9990affe00013a80b1/720p.m3u8
+# BRIDGE RNB (720p) [Geo-blocked] | HTTP Error 403: Forbidden
+https://bridgemedia-hls.cdnvideo.ru/hls/live/6affedb990affe00013a80b2/720p.m3u8
+# BRIDGE Soul (720p) [Geo-blocked] | HTTP Error 403: Forbidden
+https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed7590affe00013a80b0/720p.m3u8
+# BRIDGE Symphony (720p) [Geo-blocked] | HTTP Error 403: Forbidden
+https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d2a81d78600017e02c2/720p.m3u8
+# BRIDGE Vostok (720p) [Geo-blocked] | HTTP Error 403: Forbidden
+https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1b6881d78600017e02c5/720p.m3u8
+# Carousel (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_8/index.m3u8
+# Carousel (576p) | HTTP Error 503: Service Unavailable
+http://88.212.15.50/live/test_karusel/playlist.m3u8
+# Carousel (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/Karusel/index.m3u8
+# Channel 4 (1080p) | HTTP Error 410: Gone
+https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8
+# Channel 5 (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_5/index.m3u8
+# Channel 8 (576p) | HTTP Error 404: Not Found
+http://45.11.139.43:8555/8kanal/index.m3u8
+# Channel 8 (576p) | HTTP Error 404: Not Found
+http://v4.proofix.ru/okino-tv/index.m3u8
+# Channel 12 (576p) [Geo-blocked] | HTTP Error 404: Not Found
+https://streaming.thestream.cyou/live/7004.m3u8
+# Channel One (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_1/index.m3u8
+# Channel One (576p) | HTTP Error 503: Service Unavailable
+http://45.153.24.78/1TV/index.m3u8
+# Channel One HD (720p) | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fai
+https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
+# Che! (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/che/index.m3u8
+# Cinema (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/cinema/index.m3u8
+# Cinema | HTTP Error 403: Forbidden
+http://catchup.videoline.ru/cinema/playlist.m3u8
+# Detvora+ (1080p) | <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal 
+https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8
+# Dom kino (576p) | HTTP Error 503: Service Unavailable
+http://88.212.15.50/live/test_dom_kino/playlist.m3u8
+# Dom kino Premium (576p) | HTTP Error 503: Service Unavailable
+http://88.212.15.50/live/test_dom_kino_premium/playlist.m3u8
+# Domashniy (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_14/index.m3u8
+# Evrokino (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/Evrokino/index.m3u8
+# Extreme Sports Channel (576p) | <urlopen error timed out>
+http://46.32.176.50/extremesport/index.m3u8
+# Friday! (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_16/index.m3u8
+# Friday! (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/Pyatnica/index.m3u8
+# Gorodskoy telekanal (720p) | <urlopen error timed out>
+https://gtk.tv/hls/gtyar.m3u8
+# Gulli Girl (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/gulli_girl/index.m3u8
+# Gulli Girl (576p) | HTTP Error 404: Not Found
+https://live-3.otcnet.ru/GulliGirl/index.m3u8
+# Illusion+ (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/Illuzion+/index.m3u8
+# KHL (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/KHL/index.m3u8
+# Kino 24 (720p) | <urlopen error [Errno 11001] getaddrinfo failed>
+http://sirius.greenhosting.ru/Kino24Ru/video.m3u8
+# Kino TV (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/kino-tv/index.m3u8
+# Kino TV HD (1080p) | HTTP Error 404: Not Found
+http://176.118.197.101/KinoTvHD/playlist.m3u8
+# Klukva TV (1080p) | HTTP Error 404: Not Found
+https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
+# Komedia (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/Komediya/index.m3u8
+# KVN TV (576p) | HTTP Error 400: Bad Request
+http://178.124.179.122:8080/KVN-TV/index.m3u8
+# Mama (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/mama/index.m3u8
+# Match! Strana (576p) | HTTP Error 404: Not Found
+http://ukr.ukrainske.tv/134/keytvainua/video.m3u8
+# Match! Ultra (1080p) | <urlopen error timed out>
+http://31.148.5.241/kanal_3/index.m3u8
+# Match! Ultra (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/match/index.m3u8
+# MCM Top (576p) | <urlopen error timed out>
+http://46.32.176.50/mcmtop/index.m3u8
+# Mini Disco (720p) [Geo-blocked] | HTTP Error 403: Forbidden
+https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1c3190affe00013a80ac/720p.m3u8
+# Mir (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_18/index.m3u8
+# Mir Seriala (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/MirSeriala/index.m3u8
+# Mosfilm Gold Collection (576p) | HTTP Error 404: Not Found
+http://31.222.235.15/mosfilm/index.m3u8
+# Mult (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/Mult/index.m3u8
+# Muz-TV (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_20/index.m3u8
+# Muz-TV (576p) | <urlopen error timed out>
+http://46.32.176.50/muztv/index.m3u8
+# Muz-TV (576p) | <urlopen error timed out>
+http://185.71.81.6:8080/20/index.m3u8
+# Muzyka Pervogo (576p) | HTTP Error 503: Service Unavailable
+http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8
+# National Geographic (1080p) | <urlopen error timed out>
+http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
+# National Geographic Wild HD | <urlopen error [WinError 10061] No connection could be made because th
+http://178.76.68.60:7442/50/mpegts
+# Nostalgia (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/Nostalgiya/index.m3u8
+# NTV (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_4/index.m3u8
+# NTV (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/NTV/index.m3u8
+# NTV HD (1080p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/ntv/index.m3u8
+# NTV SD (576p) | HTTP Error 404: Not Found
+http://45.153.24.78/NTV/index.m3u8
+# O! International (720p) | HTTP Error 503: Service Unavailable
+http://88.212.15.50/live/test_telekanal_o/playlist.m3u8
+# Okko Futbol (576p) | HTTP Error 400: Bad Request
+http://178.124.179.122:8080/Setanta1/index.m3u8
+# OTR (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_9/index.m3u8
+# OTR (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/otr/index.m3u8
+# Patriot (720p) | HTTP Error 404: Not Found
+https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
+# Poehali! (576p) | HTTP Error 503: Service Unavailable
+http://88.212.15.50/live/test_poehali/playlist.m3u8
+# Pro Lyubov (1080p) | timed out
+http://hls127.freeott.top:8080/ProLubovHD/video.m3u8
+# Radio 1 (720p) [Geo-blocked] | HTTP Error 404: Not Found
+https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
+# Radost Moya (576p) | <urlopen error timed out>
+http://31.148.48.15/Radost_moya/index.m3u8
+# RBK-TV (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/RBK/index.m3u8
+# REN TV (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_11/index.m3u8
+# REN TV (576p) | <urlopen error timed out>
+http://31.148.48.15/REN-TV/index.m3u8
+# REN TV (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/ren_tv/index.m3u8
+# Retro (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/Retro/index.m3u8
+# RT (720p) | HTTP Error 403: Forbidden
+http://212.5.144.156:8080/rt/index.m3u8
+# RT Balkan (1080p) | HTTP Error 404: Not Found
+https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
+# RT HD (1080p) | <urlopen error timed out>
+http://31.148.48.15/RT_HD/index.m3u8
+# RTVi (450p) [Geo-blocked] | HTTP Error 403: Forbidden
+https://s70378.cdn.ngenix.net/rtvi/index.m3u8
+# RU.TV Kids (720p) | HTTP Error 403: Forbidden
+https://rutvkids.ru/live/efir/index.m3u8
+# Rus (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_21/index.m3u8
+# Russia-1 (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_2/index.m3u8
+# Russia-1 HD (1080p) | HTTP Error 404: Not Found
+http://176.118.197.101/RossiyaHD/index.m3u8
+# Russia-24 (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_7/index.m3u8
+# Russia-24 (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/Rossiya24/index.m3u8
+# Russia-24 HD (1080p) | HTTP Error 404: Not Found
+http://77.232.131.211/Rossiya24/index.m3u8
+# Russia-K (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_6/index.m3u8
+# Saphire (1080p) | HTTP Error 404: Not Found
+http://77.232.131.211/Sapfir/manifest.m3u8
+# Solnce (576p) | <urlopen error timed out>
+http://31.148.48.15/Solnce/index.m3u8
+# Solnce (576p) | <urlopen error timed out>
+http://46.32.176.50/solnce/index.m3u8
+# Solovyov Live (1080p) | HTTP Error 404: Not Found
+https://stream.smotrim.ru/hls2/solovievlive/playlist_6.m3u8
+# SONGTV Russia | The read operation timed out
+https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
+# Soyuzny (480p) | HTTP Error 400: Bad Request
+http://178.124.179.122:8080/TRO/index.m3u8
+# Spas (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_12/index.m3u8
+# START Air (1080p) | HTTP Error 404: Not Found
+http://176.118.197.101/START_AIR/index.m3u8
+# STS (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_13/index.m3u8
+# STS (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/CTC/index.m3u8
+# STS (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/sts/index.m3u8
+# STS SD (576p) | HTTP Error 404: Not Found
+http://45.153.24.78/STS/index.m3u8
+# Subbota! SD (576p) | <urlopen error timed out>
+http://46.32.176.50/subbota/index.m3u8
+# SuperGeroi (1080p) | <urlopen error timed out>
+http://31.148.48.15/Malish_TV/index.m3u8
+# Svoboda | HTTP Error 503: Service Unavailable
+http://88.212.15.50/live/svoboda/index.m3u8
+# Telecafe (576p) | HTTP Error 503: Service Unavailable
+http://88.212.15.50/live/test_telecafe_tv/playlist.m3u8
+# TiJi (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/tiji/index.m3u8
+# TiJi (576p) | HTTP Error 404: Not Found
+https://live-3.otcnet.ru/Tiji/index.m3u8
+# TNT (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_19/index.m3u8
+# TNT (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/THT/index.m3u8
+# TNT (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/tnt/index.m3u8
+# TNT4 (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/TNT4/index.m3u8
+# TNT4 (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/tnt4/index.m3u8
+# TNT HD (1080p) | HTTP Error 404: Not Found
+http://45.153.24.78/TNT/index.m3u8
+# Travel+Adventure HD (1080p) | HTTP Error 404: Not Found
+http://77.232.131.211/TravelAdventureHD/index.m3u8
+# TV Centr (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_10/index.m3u8
+# TV Centr (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/tvc/index.m3u8
+# TV Centr SD (576p) | <urlopen error timed out>
+http://185.71.81.6:8080/10/index.m3u8
+# TV-3 (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_15/index.m3u8
+# TV-3 (576p) | HTTP Error 404: Not Found
+http://176.118.197.101/TB3/index.m3u8
+# TV-3 (576p) | HTTP Error 400: Bad Request
+http://178.124.179.122:8080/TB-3/index.m3u8
+# TV-3 (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/tv-3/index.m3u8
+# Velvet. European Movies (1080p) | <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal 
+https://cdn.rostelekom-tv.xyz/live/LQ3j0n7j0Kq4OQm8.m3u8
+# Velvet. Golden Collection (1080p) | <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal 
+https://cdn.rostelekom-tv.xyz/live/v804qFZr0QVQ1s9Z.m3u8
+# Velvet. Mentovskiye Serialy (1080p) | <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal 
+https://cdn.rostelekom-tv.xyz/live/tWQ0ge9rspBQhRst.m3u8
+# Velvet. Scary (1080p) | <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal 
+https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8
+# Velvet. Series Hits (1080p) | <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal 
+https://cdn.rostelekom-tv.xyz/live/DeWr3Sgw1Aj2lJd0.m3u8
+# Velvet. Sovetskoe Kino (1080p) | <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal 
+https://cdn.rostelekom-tv.xyz/live/nF4sFCa49nFPHSF_.m3u8
+# Velvet. Svaty (1080p) | <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal 
+https://cdn.rostelekom-tv.xyz/live/HSxyMqDlSVR54UTN.m3u8
+# Velvet. World Series (1080p) | <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal 
+https://cdn.rostelekom-tv.xyz/live/2RR44py-yGlIWQIp.m3u8
+# Verba (720p) [Geo-blocked] | HTTP Error 403: Forbidden
+https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
+# viju History (576p) | HTTP Error 400: Bad Request
+http://178.124.179.122:8080/HistoryHD/index.m3u8
+# viju+ Sport (576p) | <urlopen error timed out>
+http://31.148.5.241/Viasat_Sport/index.m3u8
+# VIVA Russia | <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal 
+https://live20.bozztv.com/akamaissh101/ssh101/vivarussia/playlist.m3u8
+# Vremya (576p) | HTTP Error 503: Service Unavailable
+http://88.212.15.50/live/test_vremya/playlist.m3u8
+# Zvezda (1080p) | HTTP Error 403: Forbidden
+http://51.158.144.33:2021/zvezda/index.m3u8
+# Zvezda (576p) | <urlopen error timed out>
+http://31.148.5.241/kanal_17/index.m3u8
+# Zvezda (576p) | <urlopen error timed out>
+http://flussonic.linkintel.ru/zvezda/index.m3u8
+# Вера 24 | <urlopen error [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.
+https://5f05e059699ae.streamlock.net/WEB_Vera24/ngrp:Vera24.stream-adaptive/playlist.m3u8
+# ЛДПР ТВ (1080p) | <urlopen error timed out>
+http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8
+# ЛДПР ТВ (720p) | <urlopen error timed out>
+http://46.46.143.222:1935/live/mp4:ldpr.stream_720p/playlist.m3u8
+# ЛДПР ТВ (480p) | <urlopen error timed out>
+http://46.46.143.222:1935/live/mp4:ldpr.stream_480p/playlist.m3u8
+# Легендарный 24 | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fai
+https://sevas.1tvcrimea.ru/legendarniy24.m3u8
+# Мир +2 (540p) [Not 24/7] | HTTP Error 403: Forbidden
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv2_2500/playlist.m3u8
+# Мир +4 (540p) [Not 24/7] | HTTP Error 403: Forbidden
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv3_2500/playlist.m3u8
+# Мир +7 (540p) | HTTP Error 403: Forbidden
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv7_2500/playlist.m3u8
+# Радио Шансон (720p) [Not 24/7] | HTTP Error 404: Not Found
+http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8
+# РБК (576p) | HTTP Error 404: Not Found
+https://uiptv.do.am/1ufc/701293058/playlist.m3u8
+# РБК (560p) | HTTP Error 403: Forbidden
+http://92.50.128.180/utv/1358/index.m3u8
+# РЖД ТВ (1080p) [Geo-blocked] | HTTP Error 403: Forbidden
+http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
+# РЖД ТВ (360p) [Geo-blocked] | HTTP Error 403: Forbidden
+http://hls.tva.cdnvideo.ru/tva/tva.sdp/playlist.m3u8
+# Россия 24 (576p) [Not 24/7] | HTTP Error 404: Not Found
+https://uiptv.do.am/1ufc/000000006/playlist.m3u8
+# Смайл ТВ | <urlopen error [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.
+https://5f05e059699ae.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
+# Шансон ТВ (576p) [Geo-blocked] | HTTP Error 404: Not Found
+https://uiptv.do.am/1ufc/602079679/playlist.m3u8

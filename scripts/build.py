@@ -67,6 +67,7 @@ LIVE_SOURCES = [
     ("Ρωσία", "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u", 20),
 ]
 LIVE_FILE = "live.m3u"
+BLOCKED_FILE = "blocked_ru.txt"  # links που δεν παίζουν - το γράφει το check_live.py
 
 _group = re.compile(r'\s*group-title="[^"]*"')
 
@@ -128,6 +129,14 @@ def build_live():
             mine = m3u_entries(f.read())
         result += [e if entry_group(e) else with_group(e, "Δικά μου") for e in mine]
         print(f"  ✓ Δικά μου: {len(mine)} κανάλια")
+
+    blocked = os.path.join(ROOT, BLOCKED_FILE)
+    if os.path.exists(blocked):
+        with open(blocked, encoding="utf-8") as f:
+            dead = {l.strip() for l in f if l.strip() and not l.startswith("#")}
+        before = len(result)
+        result = [e for e in result if e[-1] not in dead]
+        print(f"  ✓ Βγήκαν {before - len(result)} κανάλια που δεν παίζουν")
 
     if not result:
         print("Καμία πηγή δεν δούλεψε - κρατάω την παλιά λίστα")
