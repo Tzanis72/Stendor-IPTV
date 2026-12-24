@@ -746,6 +746,71 @@ def build_rutube(group):
             "genres": sorted({s["g"] for s in shows}), "shows": shows}
 
 
+# ---------- Ντοκιμαντέρ (Rutube) ----------
+# α) έτοιμα playlists επίσημων καναλιών: (playlist, θέμα, κανάλι)
+DOC_PLAYLISTS = [
+    (402503, "Nature & travel", "Russian Geographical Society"), (669041, "Nature & travel", "Russian Geographical Society"),
+    (402505, "Nature & travel", "Russian Geographical Society"), (402504, "History", "Russian Geographical Society"),
+    (402506, "Nature & travel", "Russian Geographical Society"), (669047, "Nature & travel", "Russian Geographical Society"),
+    (402509, "Nature & travel", "Russian Geographical Society"), (397040, "Nature & travel", "Russian Geographical Society"),
+    (258567, "Nature & travel", "Yamal Media"), (158288, "History", "Yamal Media"), (1200466, "Nature & travel", "Yamal Media"),
+    (549919, "Space", "Roscosmos"), (1563431, "Space", "Roscosmos"), (334641, "Space", "Roscosmos"),
+    (24938, "Space", "Roscosmos"), (154610, "Space", "Roscosmos"),
+    (1100302, "History", "Star Media"), (1499427, "Nature & travel", "NTV"),
+]
+# β) κανάλια χωρίς playlists: διαλέγω τα ντοκιμαντέρ από τα βίντεό τους και τα ομαδοποιώ από τον τίτλο.
+#    (χρήστης, κανάλι, θέμα, σελίδες των 20, συνθήκη)
+DOC_MIN_SECONDS = 1200
+DOC_SCANS = [
+    (23367587, "TV Centre", "People & investigations", 340, lambda v: "документальный фильм" in v["title"].lower()),
+    (929615, "365 Days TV", "History", 400, lambda v: True),
+    (12050, "Zvezda", "History", 100, lambda v: (v.get("category") or {}).get("name") == "Культура"),
+]
+_doc_tail = re.compile(r"[\s.|/]*(?:документальный фильм)?\s*(?:ТВЦ|ТВ Центр)?\s*$", re.I)
+
+
+def doc_scan(arg):
+    uid, label, topic, pages, keep = arg
+    got = pmap(lambda p: rget(f"/video/person/{uid}/?page={p}").get("results") or [], range(1, pages + 1), workers=6)
+    groups, single, seen = {}, [], set()
+    for v in (v for page in got if page for v in page):
+        if (v.get("id") in seen or v.get("is_adult") or (v.get("duration") or 0) < DOC_MIN_SECONDS
+                or not v.get("title") or not keep(v)):
+            continue
+        seen.add(v["id"])
+        title = _doc_tail.sub("", clean(v["title"])) or clean(v["title"])
+        ep = {"l": title, "u": f"rutube:{v['id']}"}
+        # «Τίτλος | Σειρά» ή «Σειρά. Επεισόδιο»
+        key = title.rsplit("|", 1)[1] if "|" in title else title.split(". ", 1)[0] if ". " in title else ""
+        groups.setdefault(key.strip(" .«»\""), []).append(ep) if key.strip(" .«»\"") else single.append(ep)
+    shows = []
+    for key, eps in groups.items():
+        if len(eps) >= 3:
+            shows.append({"t": key, "g": topic, "d": label, "e": eps[:300]})
+        else:
+            single += eps
+    if single:
+        shows.append({"t": f"{label}: single films", "g": topic, "d": label, "e": single[:1500]})
+    print(f"  {label}: {len(seen)} ντοκιμαντέρ, {len(shows)} σειρές")
+    return shows
+
+
+def build_docs():
+    def from_playlist(a):
+        pid, topic, label = a
+        sh = rutube_show((rget(f"/playlist/custom/{pid}/"), topic))
+        if sh:
+            sh["t"], sh["d"] = f"{sh['t']} ({label})", label
+        return sh
+    shows = [x for x in pmap(from_playlist, DOC_PLAYLISTS, workers=6) if x]
+    print(f"  playlists: {len(shows)}/{len(DOC_PLAYLISTS)}")
+    for scan in DOC_SCANS:
+        shows += doc_scan(scan)
+    shows.sort(key=lambda s: s["t"].lower())
+    return {"id": "ru_docs", "name": "Documentaries", "lang": "ru", "updated": now(),
+            "genres": sorted({s["g"] for s in shows}), "shows": shows}
+
+
 # ============================== ΣΕΙΡΕΣ ==============================
 
 # Κάθε κανάλι: (id, όνομα, συνάρτηση, γλώσσα). Νέα κανάλια προστίθενται εδώ.
@@ -755,6 +820,7 @@ CHANNELS = [
     ("skai", "ΣΚΑΪ", build_skai, "gr"),
     ("mega", "Mega", build_mega, "gr"),
     ("ant1", "ANT1", build_ant1, "gr"),
+    ("ru_docs", "Documentaries", build_docs, "ru"),
     ("ru_youtube", "YouTube: Mosfilm & studios", build_youtube_ru, "ru"),
 ] + [(g[0], g[1], (lambda g=g: build_rutube(g)), "ru") for g in RUTUBE_GROUPS]
 
