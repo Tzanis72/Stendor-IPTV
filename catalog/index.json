@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:52:39Z",
+ "updated": "2026-12-27T10:59:27Z",
  "channels": [
   {
    "id": "ert",
@@ -7,7 +7,7 @@
    "file": "ert.json",
    "lang": "gr",
    "shows": 657,
-   "updated": "2026-12-26T10:40:00Z"
+   "updated": "2026-12-27T10:45:25Z"
   },
   {
    "id": "skai",
@@ -15,7 +15,7 @@
    "file": "skai.json",
    "lang": "gr",
    "shows": 68,
-   "updated": "2026-12-26T10:40:26Z"
+   "updated": "2026-12-27T10:45:46Z"
   },
   {
    "id": "mega",
@@ -23,7 +23,7 @@
    "file": "mega.json",
    "lang": "gr",
    "shows": 145,
-   "updated": "2026-12-26T10:41:04Z"
+   "updated": "2026-12-27T10:46:22Z"
   },
   {
    "id": "ant1",
@@ -31,15 +31,15 @@
    "file": "ant1.json",
    "lang": "gr",
    "shows": 12,
-   "updated": "2026-12-26T10:41:35Z"
+   "updated": "2026-12-27T10:46:52Z"
   },
   {
    "id": "ru_docs",
    "name": "Documentaries",
    "file": "ru_docs.json",
    "lang": "ru",
-   "shows": 73,
-   "updated": "2026-12-26T10:46:31Z"
+   "shows": 67,
+   "updated": "2026-12-27T10:52:14Z"
   },
   {
    "id": "ru_youtube",
@@ -47,7 +47,7 @@
    "file": "ru_youtube.json",
    "lang": "ru",
    "shows": 233,
-   "updated": "2026-12-26T10:49:10Z"
+   "updated": "2026-12-27T10:54:34Z"
   },
   {
    "id": "ru_films",
@@ -55,7 +55,7 @@
    "file": "ru_films.json",
    "lang": "ru",
    "shows": 15,
-   "updated": "2026-12-26T10:49:18Z"
+   "updated": "2026-12-27T10:54:43Z"
   },
   {
    "id": "ru_series",
@@ -63,7 +63,7 @@
    "file": "ru_series.json",
    "lang": "ru",
    "shows": 149,
-   "updated": "2026-12-26T10:49:47Z"
+   "updated": "2026-12-27T10:55:17Z"
   },
   {
    "id": "ru_kultura",
@@ -71,7 +71,7 @@
    "file": "ru_kultura.json",
    "lang": "ru",
    "shows": 3,
-   "updated": "2026-12-26T10:49:54Z"
+   "updated": "2026-12-27T10:55:23Z"
   },
   {
    "id": "ru_kids",
@@ -79,7 +79,7 @@
    "file": "ru_kids.json",
    "lang": "ru",
    "shows": 29,
-   "updated": "2026-12-26T10:50:13Z"
+   "updated": "2026-12-27T10:55:46Z"
   },
   {
    "id": "ru_tv",
@@ -87,7 +87,7 @@
    "file": "ru_tv.json",
    "lang": "ru",
    "shows": 173,
-   "updated": "2026-12-26T10:51:29Z"
+   "updated": "2026-12-27T10:57:40Z"
   },
   {
    "id": "ru_moscow24",
@@ -95,7 +95,7 @@
    "file": "ru_moscow24.json",
    "lang": "ru",
    "shows": 103,
-   "updated": "2026-12-26T10:52:39Z"
+   "updated": "2026-12-27T10:59:27Z"
   }
  ]
 }
