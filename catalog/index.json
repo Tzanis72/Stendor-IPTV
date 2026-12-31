@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:29:47Z",
+ "updated": "2026-12-31T12:06:13Z",
  "channels": [
   {
    "id": "ert",
@@ -7,7 +7,7 @@
    "file": "ert.json",
    "lang": "gr",
    "shows": 657,
-   "updated": "2026-12-30T11:17:57Z"
+   "updated": "2026-12-31T11:38:32Z"
   },
   {
    "id": "skai",
@@ -15,31 +15,31 @@
    "file": "skai.json",
    "lang": "gr",
    "shows": 68,
-   "updated": "2026-12-30T11:18:16Z"
+   "updated": "2026-12-31T11:38:58Z"
   },
   {
    "id": "mega",
    "name": "Mega",
    "file": "mega.json",
    "lang": "gr",
-   "shows": 147,
-   "updated": "2026-12-30T11:18:45Z"
+   "shows": 146,
+   "updated": "2026-12-31T11:39:40Z"
   },
   {
    "id": "ant1",
    "name": "ANT1",
    "file": "ant1.json",
    "lang": "gr",
-   "shows": 11,
-   "updated": "2026-12-30T11:18:52Z"
+   "shows": 12,
+   "updated": "2026-12-31T11:40:10Z"
   },
   {
    "id": "ru_docs",
    "name": "Documentaries",
    "file": "ru_docs.json",
    "lang": "ru",
-   "shows": 80,
-   "updated": "2026-12-30T11:23:31Z"
+   "shows": 76,
+   "updated": "2026-12-31T11:47:11Z"
   },
   {
    "id": "ru_youtube",
@@ -47,7 +47,7 @@
    "file": "ru_youtube.json",
    "lang": "ru",
    "shows": 233,
-   "updated": "2026-12-30T11:25:58Z"
+   "updated": "2026-12-31T11:49:53Z"
   },
   {
    "id": "ru_films",
@@ -55,7 +55,7 @@
    "file": "ru_films.json",
    "lang": "ru",
    "shows": 15,
-   "updated": "2026-12-30T11:26:04Z"
+   "updated": "2026-12-31T11:50:04Z"
   },
   {
    "id": "ru_series",
@@ -63,7 +63,7 @@
    "file": "ru_series.json",
    "lang": "ru",
    "shows": 148,
-   "updated": "2026-12-30T11:26:30Z"
+   "updated": "2026-12-31T11:50:43Z"
   },
   {
    "id": "ru_kultura",
@@ -71,7 +71,7 @@
    "file": "ru_kultura.json",
    "lang": "ru",
    "shows": 3,
-   "updated": "2026-12-30T11:26:35Z"
+   "updated": "2026-12-31T11:50:53Z"
   },
   {
    "id": "ru_kids",
@@ -79,23 +79,23 @@
    "file": "ru_kids.json",
    "lang": "ru",
    "shows": 29,
-   "updated": "2026-12-30T11:26:54Z"
+   "updated": "2026-12-31T11:51:25Z"
   },
   {
    "id": "ru_tv",
    "name": "TV shows: Channel One, Russia 1, NTV",
    "file": "ru_tv.json",
    "lang": "ru",
-   "shows": 173,
-   "updated": "2026-12-30T11:28:12Z"
+   "shows": 172,
+   "updated": "2026-12-31T11:53:14Z"
   },
   {
    "id": "ru_moscow24",
    "name": "Moscow 24",
    "file": "ru_moscow24.json",
    "lang": "ru",
-   "shows": 103,
-   "updated": "2026-12-30T11:29:47Z"
+   "shows": 98,
+   "updated": "2026-12-31T12:06:13Z"
   }
  ]
 }
