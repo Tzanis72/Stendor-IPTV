@@ -803,3 +803,5 @@ http://217.113.17.129/Tlc/index.m3u8
 http://200.234.100.204:8791/channel.m3u
 #EXTINF:-1 group-title="Ρωσία" tvg-id="SetantaSports1.ru@SD",Setanta Sports 1
 http://45.195.139.56:8000/playlist.m3u8
+#EXTINF:-1 group-title="Ρωσία" tvg-id="ShansonTV.ru@SD",Shanson TV SD (576p)
+http://85.237.89.70:9590/uk-s/MTV-Club/index.m3u8
